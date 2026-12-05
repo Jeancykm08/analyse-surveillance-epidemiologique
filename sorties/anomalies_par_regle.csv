@@ -1,0 +1,9 @@
+regle,action,occurrences
+semaine non rapportée (cellule vide),laissée manquante,463
+maladie non disponible cette année (N/A),laissée manquante,104
+creux lié à un décalage de notification,conservé ; moyenné avec le pic voisin,98
+pic de rattrapage / double déclaration,conservé ; moyenné avec le(s) creux voisin(s),95
+valeur atypique (score robuste > 6.0),conservée ; à vérifier,65
+semaine identique à l'année précédente (copier-coller),écartée,38
+zéro isolé dans une série habituellement élevée,écarté,10
+valeur négative (différence de cumuls),écartée,1

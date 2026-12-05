@@ -1,0 +1,101 @@
+libelle,annee,semaines_exploitables,semaines_attendues,completude_pct
+Chikungunya,2019,51,52,98.1
+Chikungunya,2020,26,52,50.0
+Chikungunya,2021,52,52,100.0
+Chikungunya,2022,50,52,96.2
+Chikungunya,2023,42,43,97.7
+Choléra,2019,48,52,92.3
+Choléra,2020,26,52,50.0
+Choléra,2021,51,52,98.1
+Choléra,2022,47,52,90.4
+Choléra,2023,36,43,83.7
+Coqueluche,2019,52,52,100.0
+Coqueluche,2020,26,52,50.0
+Coqueluche,2021,52,52,100.0
+Coqueluche,2022,52,52,100.0
+Coqueluche,2023,43,43,100.0
+Dengue,2019,50,52,96.2
+Dengue,2020,26,52,50.0
+Dengue,2021,51,52,98.1
+Dengue,2022,45,52,86.5
+Dengue,2023,41,43,95.3
+Diarrhée sanglante aiguë,2019,48,52,92.3
+Diarrhée sanglante aiguë,2020,26,52,50.0
+Diarrhée sanglante aiguë,2021,51,52,98.1
+Diarrhée sanglante aiguë,2022,50,52,96.2
+Diarrhée sanglante aiguë,2023,40,43,93.0
+Diphtérie,2019,52,52,100.0
+Diphtérie,2020,26,52,50.0
+Diphtérie,2021,52,52,100.0
+Diphtérie,2022,52,52,100.0
+Diphtérie,2023,43,43,100.0
+Fièvre typhoïde,2019,48,52,92.3
+Fièvre typhoïde,2020,26,52,50.0
+Fièvre typhoïde,2021,51,52,98.1
+Fièvre typhoïde,2022,47,52,90.4
+Fièvre typhoïde,2023,43,43,100.0
+Hépatite A,2019,52,52,100.0
+Hépatite A,2020,26,52,50.0
+Hépatite A,2021,52,52,100.0
+Hépatite A,2022,52,52,100.0
+Hépatite A,2023,43,43,100.0
+Hépatite virale aiguë,2019,0,52,0.0
+Hépatite virale aiguë,2020,0,52,0.0
+Hépatite virale aiguë,2021,52,52,100.0
+Hépatite virale aiguë,2022,50,52,96.2
+Hépatite virale aiguë,2023,40,43,93.0
+Leptospirose,2019,50,52,96.2
+Leptospirose,2020,26,52,50.0
+Leptospirose,2021,49,52,94.2
+Leptospirose,2022,46,52,88.5
+Leptospirose,2023,42,43,97.7
+Méningococcie,2019,52,52,100.0
+Méningococcie,2020,26,52,50.0
+Méningococcie,2021,52,52,100.0
+Méningococcie,2022,52,52,100.0
+Méningococcie,2023,43,43,100.0
+Paralysie flasque aiguë (PFA),2019,52,52,100.0
+Paralysie flasque aiguë (PFA),2020,25,52,48.1
+Paralysie flasque aiguë (PFA),2021,52,52,100.0
+Paralysie flasque aiguë (PFA),2022,51,52,98.1
+Paralysie flasque aiguë (PFA),2023,42,43,97.7
+Rage,2019,52,52,100.0
+Rage,2020,26,52,50.0
+Rage,2021,52,52,100.0
+Rage,2022,52,52,100.0
+Rage,2023,43,43,100.0
+Rotavirus,2019,49,52,94.2
+Rotavirus,2020,26,52,50.0
+Rotavirus,2021,51,52,98.1
+Rotavirus,2022,48,52,92.3
+Rotavirus,2023,42,43,97.7
+Rougeole,2019,46,52,88.5
+Rougeole,2020,25,52,48.1
+Rougeole,2021,52,52,100.0
+Rougeole,2022,50,52,96.2
+Rougeole,2023,42,43,97.7
+Rubéole,2019,48,52,92.3
+Rubéole,2020,26,52,50.0
+Rubéole,2021,52,52,100.0
+Rubéole,2022,52,52,100.0
+Rubéole,2023,43,43,100.0
+Syndrome grippal,2019,50,52,96.2
+Syndrome grippal,2020,26,52,50.0
+Syndrome grippal,2021,52,52,100.0
+Syndrome grippal,2022,47,52,90.4
+Syndrome grippal,2023,42,43,97.7
+Syndrome méningo-encéphalitique aigu,2019,52,52,100.0
+Syndrome méningo-encéphalitique aigu,2020,25,52,48.1
+Syndrome méningo-encéphalitique aigu,2021,49,52,94.2
+Syndrome méningo-encéphalitique aigu,2022,46,52,88.5
+Syndrome méningo-encéphalitique aigu,2023,41,43,95.3
+Tétanos non néonatal,2019,52,52,100.0
+Tétanos non néonatal,2020,26,52,50.0
+Tétanos non néonatal,2021,52,52,100.0
+Tétanos non néonatal,2022,52,52,100.0
+Tétanos non néonatal,2023,43,43,100.0
+Tétanos néonatal,2019,52,52,100.0
+Tétanos néonatal,2020,26,52,50.0
+Tétanos néonatal,2021,52,52,100.0
+Tétanos néonatal,2022,52,52,100.0
+Tétanos néonatal,2023,43,43,100.0

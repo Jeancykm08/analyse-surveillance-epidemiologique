@@ -1,0 +1,875 @@
+annee,semaine,code_maladie,regle,valeur,action
+2020,11,CHIK,semaine non rapportée (cellule vide),,laissée manquante
+2020,12,CHIK,semaine non rapportée (cellule vide),,laissée manquante
+2020,13,CHIK,semaine non rapportée (cellule vide),,laissée manquante
+2020,14,CHIK,semaine non rapportée (cellule vide),,laissée manquante
+2020,15,CHIK,semaine non rapportée (cellule vide),,laissée manquante
+2020,16,CHIK,semaine non rapportée (cellule vide),,laissée manquante
+2020,17,CHIK,semaine non rapportée (cellule vide),,laissée manquante
+2020,18,CHIK,semaine non rapportée (cellule vide),,laissée manquante
+2020,19,CHIK,semaine non rapportée (cellule vide),,laissée manquante
+2020,20,CHIK,semaine non rapportée (cellule vide),,laissée manquante
+2020,21,CHIK,semaine non rapportée (cellule vide),,laissée manquante
+2020,22,CHIK,semaine non rapportée (cellule vide),,laissée manquante
+2020,23,CHIK,semaine non rapportée (cellule vide),,laissée manquante
+2020,24,CHIK,semaine non rapportée (cellule vide),,laissée manquante
+2020,25,CHIK,semaine non rapportée (cellule vide),,laissée manquante
+2020,26,CHIK,semaine non rapportée (cellule vide),,laissée manquante
+2020,35,CHIK,semaine non rapportée (cellule vide),,laissée manquante
+2020,36,CHIK,semaine non rapportée (cellule vide),,laissée manquante
+2020,37,CHIK,semaine non rapportée (cellule vide),,laissée manquante
+2020,38,CHIK,semaine non rapportée (cellule vide),,laissée manquante
+2020,43,CHIK,semaine non rapportée (cellule vide),,laissée manquante
+2020,44,CHIK,semaine non rapportée (cellule vide),,laissée manquante
+2020,45,CHIK,semaine non rapportée (cellule vide),,laissée manquante
+2020,52,CHIK,semaine non rapportée (cellule vide),,laissée manquante
+2020,11,CHOL,semaine non rapportée (cellule vide),,laissée manquante
+2020,12,CHOL,semaine non rapportée (cellule vide),,laissée manquante
+2020,13,CHOL,semaine non rapportée (cellule vide),,laissée manquante
+2020,14,CHOL,semaine non rapportée (cellule vide),,laissée manquante
+2020,15,CHOL,semaine non rapportée (cellule vide),,laissée manquante
+2020,16,CHOL,semaine non rapportée (cellule vide),,laissée manquante
+2020,17,CHOL,semaine non rapportée (cellule vide),,laissée manquante
+2020,18,CHOL,semaine non rapportée (cellule vide),,laissée manquante
+2020,19,CHOL,semaine non rapportée (cellule vide),,laissée manquante
+2020,20,CHOL,semaine non rapportée (cellule vide),,laissée manquante
+2020,21,CHOL,semaine non rapportée (cellule vide),,laissée manquante
+2020,22,CHOL,semaine non rapportée (cellule vide),,laissée manquante
+2020,23,CHOL,semaine non rapportée (cellule vide),,laissée manquante
+2020,24,CHOL,semaine non rapportée (cellule vide),,laissée manquante
+2020,25,CHOL,semaine non rapportée (cellule vide),,laissée manquante
+2020,26,CHOL,semaine non rapportée (cellule vide),,laissée manquante
+2020,35,CHOL,semaine non rapportée (cellule vide),,laissée manquante
+2020,36,CHOL,semaine non rapportée (cellule vide),,laissée manquante
+2020,37,CHOL,semaine non rapportée (cellule vide),,laissée manquante
+2020,38,CHOL,semaine non rapportée (cellule vide),,laissée manquante
+2020,43,CHOL,semaine non rapportée (cellule vide),,laissée manquante
+2020,44,CHOL,semaine non rapportée (cellule vide),,laissée manquante
+2020,45,CHOL,semaine non rapportée (cellule vide),,laissée manquante
+2020,52,CHOL,semaine non rapportée (cellule vide),,laissée manquante
+2020,11,COQ,semaine non rapportée (cellule vide),,laissée manquante
+2020,12,COQ,semaine non rapportée (cellule vide),,laissée manquante
+2020,13,COQ,semaine non rapportée (cellule vide),,laissée manquante
+2020,14,COQ,semaine non rapportée (cellule vide),,laissée manquante
+2020,15,COQ,semaine non rapportée (cellule vide),,laissée manquante
+2020,16,COQ,semaine non rapportée (cellule vide),,laissée manquante
+2020,17,COQ,semaine non rapportée (cellule vide),,laissée manquante
+2020,18,COQ,semaine non rapportée (cellule vide),,laissée manquante
+2020,19,COQ,semaine non rapportée (cellule vide),,laissée manquante
+2020,20,COQ,semaine non rapportée (cellule vide),,laissée manquante
+2020,21,COQ,semaine non rapportée (cellule vide),,laissée manquante
+2020,22,COQ,semaine non rapportée (cellule vide),,laissée manquante
+2020,23,COQ,semaine non rapportée (cellule vide),,laissée manquante
+2020,24,COQ,semaine non rapportée (cellule vide),,laissée manquante
+2020,25,COQ,semaine non rapportée (cellule vide),,laissée manquante
+2020,26,COQ,semaine non rapportée (cellule vide),,laissée manquante
+2020,35,COQ,semaine non rapportée (cellule vide),,laissée manquante
+2020,36,COQ,semaine non rapportée (cellule vide),,laissée manquante
+2020,37,COQ,semaine non rapportée (cellule vide),,laissée manquante
+2020,38,COQ,semaine non rapportée (cellule vide),,laissée manquante
+2020,43,COQ,semaine non rapportée (cellule vide),,laissée manquante
+2020,44,COQ,semaine non rapportée (cellule vide),,laissée manquante
+2020,45,COQ,semaine non rapportée (cellule vide),,laissée manquante
+2020,52,COQ,semaine non rapportée (cellule vide),,laissée manquante
+2020,11,DENG,semaine non rapportée (cellule vide),,laissée manquante
+2020,12,DENG,semaine non rapportée (cellule vide),,laissée manquante
+2020,13,DENG,semaine non rapportée (cellule vide),,laissée manquante
+2020,14,DENG,semaine non rapportée (cellule vide),,laissée manquante
+2020,15,DENG,semaine non rapportée (cellule vide),,laissée manquante
+2020,16,DENG,semaine non rapportée (cellule vide),,laissée manquante
+2020,17,DENG,semaine non rapportée (cellule vide),,laissée manquante
+2020,18,DENG,semaine non rapportée (cellule vide),,laissée manquante
+2020,19,DENG,semaine non rapportée (cellule vide),,laissée manquante
+2020,20,DENG,semaine non rapportée (cellule vide),,laissée manquante
+2020,21,DENG,semaine non rapportée (cellule vide),,laissée manquante
+2020,22,DENG,semaine non rapportée (cellule vide),,laissée manquante
+2020,23,DENG,semaine non rapportée (cellule vide),,laissée manquante
+2020,24,DENG,semaine non rapportée (cellule vide),,laissée manquante
+2020,25,DENG,semaine non rapportée (cellule vide),,laissée manquante
+2020,26,DENG,semaine non rapportée (cellule vide),,laissée manquante
+2020,35,DENG,semaine non rapportée (cellule vide),,laissée manquante
+2020,36,DENG,semaine non rapportée (cellule vide),,laissée manquante
+2020,37,DENG,semaine non rapportée (cellule vide),,laissée manquante
+2020,38,DENG,semaine non rapportée (cellule vide),,laissée manquante
+2020,43,DENG,semaine non rapportée (cellule vide),,laissée manquante
+2020,44,DENG,semaine non rapportée (cellule vide),,laissée manquante
+2020,45,DENG,semaine non rapportée (cellule vide),,laissée manquante
+2020,52,DENG,semaine non rapportée (cellule vide),,laissée manquante
+2023,25,DENG,semaine non rapportée (cellule vide),,laissée manquante
+2020,11,DIPH,semaine non rapportée (cellule vide),,laissée manquante
+2020,12,DIPH,semaine non rapportée (cellule vide),,laissée manquante
+2020,13,DIPH,semaine non rapportée (cellule vide),,laissée manquante
+2020,14,DIPH,semaine non rapportée (cellule vide),,laissée manquante
+2020,15,DIPH,semaine non rapportée (cellule vide),,laissée manquante
+2020,16,DIPH,semaine non rapportée (cellule vide),,laissée manquante
+2020,17,DIPH,semaine non rapportée (cellule vide),,laissée manquante
+2020,18,DIPH,semaine non rapportée (cellule vide),,laissée manquante
+2020,19,DIPH,semaine non rapportée (cellule vide),,laissée manquante
+2020,20,DIPH,semaine non rapportée (cellule vide),,laissée manquante
+2020,21,DIPH,semaine non rapportée (cellule vide),,laissée manquante
+2020,22,DIPH,semaine non rapportée (cellule vide),,laissée manquante
+2020,23,DIPH,semaine non rapportée (cellule vide),,laissée manquante
+2020,24,DIPH,semaine non rapportée (cellule vide),,laissée manquante
+2020,25,DIPH,semaine non rapportée (cellule vide),,laissée manquante
+2020,26,DIPH,semaine non rapportée (cellule vide),,laissée manquante
+2020,35,DIPH,semaine non rapportée (cellule vide),,laissée manquante
+2020,36,DIPH,semaine non rapportée (cellule vide),,laissée manquante
+2020,37,DIPH,semaine non rapportée (cellule vide),,laissée manquante
+2020,38,DIPH,semaine non rapportée (cellule vide),,laissée manquante
+2020,43,DIPH,semaine non rapportée (cellule vide),,laissée manquante
+2020,44,DIPH,semaine non rapportée (cellule vide),,laissée manquante
+2020,45,DIPH,semaine non rapportée (cellule vide),,laissée manquante
+2020,52,DIPH,semaine non rapportée (cellule vide),,laissée manquante
+2020,11,DSA,semaine non rapportée (cellule vide),,laissée manquante
+2020,12,DSA,semaine non rapportée (cellule vide),,laissée manquante
+2020,13,DSA,semaine non rapportée (cellule vide),,laissée manquante
+2020,14,DSA,semaine non rapportée (cellule vide),,laissée manquante
+2020,15,DSA,semaine non rapportée (cellule vide),,laissée manquante
+2020,16,DSA,semaine non rapportée (cellule vide),,laissée manquante
+2020,17,DSA,semaine non rapportée (cellule vide),,laissée manquante
+2020,18,DSA,semaine non rapportée (cellule vide),,laissée manquante
+2020,19,DSA,semaine non rapportée (cellule vide),,laissée manquante
+2020,20,DSA,semaine non rapportée (cellule vide),,laissée manquante
+2020,21,DSA,semaine non rapportée (cellule vide),,laissée manquante
+2020,22,DSA,semaine non rapportée (cellule vide),,laissée manquante
+2020,23,DSA,semaine non rapportée (cellule vide),,laissée manquante
+2020,24,DSA,semaine non rapportée (cellule vide),,laissée manquante
+2020,25,DSA,semaine non rapportée (cellule vide),,laissée manquante
+2020,26,DSA,semaine non rapportée (cellule vide),,laissée manquante
+2020,35,DSA,semaine non rapportée (cellule vide),,laissée manquante
+2020,36,DSA,semaine non rapportée (cellule vide),,laissée manquante
+2020,37,DSA,semaine non rapportée (cellule vide),,laissée manquante
+2020,38,DSA,semaine non rapportée (cellule vide),,laissée manquante
+2020,43,DSA,semaine non rapportée (cellule vide),,laissée manquante
+2020,44,DSA,semaine non rapportée (cellule vide),,laissée manquante
+2020,45,DSA,semaine non rapportée (cellule vide),,laissée manquante
+2020,52,DSA,semaine non rapportée (cellule vide),,laissée manquante
+2020,11,HEPA,semaine non rapportée (cellule vide),,laissée manquante
+2020,12,HEPA,semaine non rapportée (cellule vide),,laissée manquante
+2020,13,HEPA,semaine non rapportée (cellule vide),,laissée manquante
+2020,14,HEPA,semaine non rapportée (cellule vide),,laissée manquante
+2020,15,HEPA,semaine non rapportée (cellule vide),,laissée manquante
+2020,16,HEPA,semaine non rapportée (cellule vide),,laissée manquante
+2020,17,HEPA,semaine non rapportée (cellule vide),,laissée manquante
+2020,18,HEPA,semaine non rapportée (cellule vide),,laissée manquante
+2020,19,HEPA,semaine non rapportée (cellule vide),,laissée manquante
+2020,20,HEPA,semaine non rapportée (cellule vide),,laissée manquante
+2020,21,HEPA,semaine non rapportée (cellule vide),,laissée manquante
+2020,22,HEPA,semaine non rapportée (cellule vide),,laissée manquante
+2020,23,HEPA,semaine non rapportée (cellule vide),,laissée manquante
+2020,24,HEPA,semaine non rapportée (cellule vide),,laissée manquante
+2020,25,HEPA,semaine non rapportée (cellule vide),,laissée manquante
+2020,26,HEPA,semaine non rapportée (cellule vide),,laissée manquante
+2020,35,HEPA,semaine non rapportée (cellule vide),,laissée manquante
+2020,36,HEPA,semaine non rapportée (cellule vide),,laissée manquante
+2020,37,HEPA,semaine non rapportée (cellule vide),,laissée manquante
+2020,38,HEPA,semaine non rapportée (cellule vide),,laissée manquante
+2020,43,HEPA,semaine non rapportée (cellule vide),,laissée manquante
+2020,44,HEPA,semaine non rapportée (cellule vide),,laissée manquante
+2020,45,HEPA,semaine non rapportée (cellule vide),,laissée manquante
+2020,52,HEPA,semaine non rapportée (cellule vide),,laissée manquante
+2020,11,LEPTO,semaine non rapportée (cellule vide),,laissée manquante
+2020,12,LEPTO,semaine non rapportée (cellule vide),,laissée manquante
+2020,13,LEPTO,semaine non rapportée (cellule vide),,laissée manquante
+2020,14,LEPTO,semaine non rapportée (cellule vide),,laissée manquante
+2020,15,LEPTO,semaine non rapportée (cellule vide),,laissée manquante
+2020,16,LEPTO,semaine non rapportée (cellule vide),,laissée manquante
+2020,17,LEPTO,semaine non rapportée (cellule vide),,laissée manquante
+2020,18,LEPTO,semaine non rapportée (cellule vide),,laissée manquante
+2020,19,LEPTO,semaine non rapportée (cellule vide),,laissée manquante
+2020,20,LEPTO,semaine non rapportée (cellule vide),,laissée manquante
+2020,21,LEPTO,semaine non rapportée (cellule vide),,laissée manquante
+2020,22,LEPTO,semaine non rapportée (cellule vide),,laissée manquante
+2020,23,LEPTO,semaine non rapportée (cellule vide),,laissée manquante
+2020,24,LEPTO,semaine non rapportée (cellule vide),,laissée manquante
+2020,25,LEPTO,semaine non rapportée (cellule vide),,laissée manquante
+2020,26,LEPTO,semaine non rapportée (cellule vide),,laissée manquante
+2020,35,LEPTO,semaine non rapportée (cellule vide),,laissée manquante
+2020,36,LEPTO,semaine non rapportée (cellule vide),,laissée manquante
+2020,37,LEPTO,semaine non rapportée (cellule vide),,laissée manquante
+2020,38,LEPTO,semaine non rapportée (cellule vide),,laissée manquante
+2020,43,LEPTO,semaine non rapportée (cellule vide),,laissée manquante
+2020,44,LEPTO,semaine non rapportée (cellule vide),,laissée manquante
+2020,45,LEPTO,semaine non rapportée (cellule vide),,laissée manquante
+2020,52,LEPTO,semaine non rapportée (cellule vide),,laissée manquante
+2020,11,MENI,semaine non rapportée (cellule vide),,laissée manquante
+2020,12,MENI,semaine non rapportée (cellule vide),,laissée manquante
+2020,13,MENI,semaine non rapportée (cellule vide),,laissée manquante
+2020,14,MENI,semaine non rapportée (cellule vide),,laissée manquante
+2020,15,MENI,semaine non rapportée (cellule vide),,laissée manquante
+2020,16,MENI,semaine non rapportée (cellule vide),,laissée manquante
+2020,17,MENI,semaine non rapportée (cellule vide),,laissée manquante
+2020,18,MENI,semaine non rapportée (cellule vide),,laissée manquante
+2020,19,MENI,semaine non rapportée (cellule vide),,laissée manquante
+2020,20,MENI,semaine non rapportée (cellule vide),,laissée manquante
+2020,21,MENI,semaine non rapportée (cellule vide),,laissée manquante
+2020,22,MENI,semaine non rapportée (cellule vide),,laissée manquante
+2020,23,MENI,semaine non rapportée (cellule vide),,laissée manquante
+2020,24,MENI,semaine non rapportée (cellule vide),,laissée manquante
+2020,25,MENI,semaine non rapportée (cellule vide),,laissée manquante
+2020,26,MENI,semaine non rapportée (cellule vide),,laissée manquante
+2020,35,MENI,semaine non rapportée (cellule vide),,laissée manquante
+2020,36,MENI,semaine non rapportée (cellule vide),,laissée manquante
+2020,37,MENI,semaine non rapportée (cellule vide),,laissée manquante
+2020,38,MENI,semaine non rapportée (cellule vide),,laissée manquante
+2020,43,MENI,semaine non rapportée (cellule vide),,laissée manquante
+2020,44,MENI,semaine non rapportée (cellule vide),,laissée manquante
+2020,45,MENI,semaine non rapportée (cellule vide),,laissée manquante
+2020,52,MENI,semaine non rapportée (cellule vide),,laissée manquante
+2020,11,PFA,semaine non rapportée (cellule vide),,laissée manquante
+2020,12,PFA,semaine non rapportée (cellule vide),,laissée manquante
+2020,13,PFA,semaine non rapportée (cellule vide),,laissée manquante
+2020,14,PFA,semaine non rapportée (cellule vide),,laissée manquante
+2020,15,PFA,semaine non rapportée (cellule vide),,laissée manquante
+2020,16,PFA,semaine non rapportée (cellule vide),,laissée manquante
+2020,17,PFA,semaine non rapportée (cellule vide),,laissée manquante
+2020,18,PFA,semaine non rapportée (cellule vide),,laissée manquante
+2020,19,PFA,semaine non rapportée (cellule vide),,laissée manquante
+2020,20,PFA,semaine non rapportée (cellule vide),,laissée manquante
+2020,21,PFA,semaine non rapportée (cellule vide),,laissée manquante
+2020,22,PFA,semaine non rapportée (cellule vide),,laissée manquante
+2020,23,PFA,semaine non rapportée (cellule vide),,laissée manquante
+2020,24,PFA,semaine non rapportée (cellule vide),,laissée manquante
+2020,25,PFA,semaine non rapportée (cellule vide),,laissée manquante
+2020,26,PFA,semaine non rapportée (cellule vide),,laissée manquante
+2020,35,PFA,semaine non rapportée (cellule vide),,laissée manquante
+2020,36,PFA,semaine non rapportée (cellule vide),,laissée manquante
+2020,37,PFA,semaine non rapportée (cellule vide),,laissée manquante
+2020,38,PFA,semaine non rapportée (cellule vide),,laissée manquante
+2020,43,PFA,semaine non rapportée (cellule vide),,laissée manquante
+2020,44,PFA,semaine non rapportée (cellule vide),,laissée manquante
+2020,45,PFA,semaine non rapportée (cellule vide),,laissée manquante
+2020,52,PFA,semaine non rapportée (cellule vide),,laissée manquante
+2020,11,RAGE,semaine non rapportée (cellule vide),,laissée manquante
+2020,12,RAGE,semaine non rapportée (cellule vide),,laissée manquante
+2020,13,RAGE,semaine non rapportée (cellule vide),,laissée manquante
+2020,14,RAGE,semaine non rapportée (cellule vide),,laissée manquante
+2020,15,RAGE,semaine non rapportée (cellule vide),,laissée manquante
+2020,16,RAGE,semaine non rapportée (cellule vide),,laissée manquante
+2020,17,RAGE,semaine non rapportée (cellule vide),,laissée manquante
+2020,18,RAGE,semaine non rapportée (cellule vide),,laissée manquante
+2020,19,RAGE,semaine non rapportée (cellule vide),,laissée manquante
+2020,20,RAGE,semaine non rapportée (cellule vide),,laissée manquante
+2020,21,RAGE,semaine non rapportée (cellule vide),,laissée manquante
+2020,22,RAGE,semaine non rapportée (cellule vide),,laissée manquante
+2020,23,RAGE,semaine non rapportée (cellule vide),,laissée manquante
+2020,24,RAGE,semaine non rapportée (cellule vide),,laissée manquante
+2020,25,RAGE,semaine non rapportée (cellule vide),,laissée manquante
+2020,26,RAGE,semaine non rapportée (cellule vide),,laissée manquante
+2020,35,RAGE,semaine non rapportée (cellule vide),,laissée manquante
+2020,36,RAGE,semaine non rapportée (cellule vide),,laissée manquante
+2020,37,RAGE,semaine non rapportée (cellule vide),,laissée manquante
+2020,38,RAGE,semaine non rapportée (cellule vide),,laissée manquante
+2020,43,RAGE,semaine non rapportée (cellule vide),,laissée manquante
+2020,44,RAGE,semaine non rapportée (cellule vide),,laissée manquante
+2020,45,RAGE,semaine non rapportée (cellule vide),,laissée manquante
+2020,52,RAGE,semaine non rapportée (cellule vide),,laissée manquante
+2020,11,ROTA,semaine non rapportée (cellule vide),,laissée manquante
+2020,12,ROTA,semaine non rapportée (cellule vide),,laissée manquante
+2020,13,ROTA,semaine non rapportée (cellule vide),,laissée manquante
+2020,14,ROTA,semaine non rapportée (cellule vide),,laissée manquante
+2020,15,ROTA,semaine non rapportée (cellule vide),,laissée manquante
+2020,16,ROTA,semaine non rapportée (cellule vide),,laissée manquante
+2020,17,ROTA,semaine non rapportée (cellule vide),,laissée manquante
+2020,18,ROTA,semaine non rapportée (cellule vide),,laissée manquante
+2020,19,ROTA,semaine non rapportée (cellule vide),,laissée manquante
+2020,20,ROTA,semaine non rapportée (cellule vide),,laissée manquante
+2020,21,ROTA,semaine non rapportée (cellule vide),,laissée manquante
+2020,22,ROTA,semaine non rapportée (cellule vide),,laissée manquante
+2020,23,ROTA,semaine non rapportée (cellule vide),,laissée manquante
+2020,24,ROTA,semaine non rapportée (cellule vide),,laissée manquante
+2020,25,ROTA,semaine non rapportée (cellule vide),,laissée manquante
+2020,26,ROTA,semaine non rapportée (cellule vide),,laissée manquante
+2020,35,ROTA,semaine non rapportée (cellule vide),,laissée manquante
+2020,36,ROTA,semaine non rapportée (cellule vide),,laissée manquante
+2020,37,ROTA,semaine non rapportée (cellule vide),,laissée manquante
+2020,38,ROTA,semaine non rapportée (cellule vide),,laissée manquante
+2020,43,ROTA,semaine non rapportée (cellule vide),,laissée manquante
+2020,44,ROTA,semaine non rapportée (cellule vide),,laissée manquante
+2020,45,ROTA,semaine non rapportée (cellule vide),,laissée manquante
+2020,52,ROTA,semaine non rapportée (cellule vide),,laissée manquante
+2019,1,ROUG,semaine non rapportée (cellule vide),,laissée manquante
+2019,2,ROUG,semaine non rapportée (cellule vide),,laissée manquante
+2019,3,ROUG,semaine non rapportée (cellule vide),,laissée manquante
+2020,11,ROUG,semaine non rapportée (cellule vide),,laissée manquante
+2020,12,ROUG,semaine non rapportée (cellule vide),,laissée manquante
+2020,13,ROUG,semaine non rapportée (cellule vide),,laissée manquante
+2020,14,ROUG,semaine non rapportée (cellule vide),,laissée manquante
+2020,15,ROUG,semaine non rapportée (cellule vide),,laissée manquante
+2020,16,ROUG,semaine non rapportée (cellule vide),,laissée manquante
+2020,17,ROUG,semaine non rapportée (cellule vide),,laissée manquante
+2020,18,ROUG,semaine non rapportée (cellule vide),,laissée manquante
+2020,19,ROUG,semaine non rapportée (cellule vide),,laissée manquante
+2020,20,ROUG,semaine non rapportée (cellule vide),,laissée manquante
+2020,21,ROUG,semaine non rapportée (cellule vide),,laissée manquante
+2020,22,ROUG,semaine non rapportée (cellule vide),,laissée manquante
+2020,23,ROUG,semaine non rapportée (cellule vide),,laissée manquante
+2020,24,ROUG,semaine non rapportée (cellule vide),,laissée manquante
+2020,25,ROUG,semaine non rapportée (cellule vide),,laissée manquante
+2020,26,ROUG,semaine non rapportée (cellule vide),,laissée manquante
+2020,35,ROUG,semaine non rapportée (cellule vide),,laissée manquante
+2020,36,ROUG,semaine non rapportée (cellule vide),,laissée manquante
+2020,37,ROUG,semaine non rapportée (cellule vide),,laissée manquante
+2020,38,ROUG,semaine non rapportée (cellule vide),,laissée manquante
+2020,43,ROUG,semaine non rapportée (cellule vide),,laissée manquante
+2020,44,ROUG,semaine non rapportée (cellule vide),,laissée manquante
+2020,45,ROUG,semaine non rapportée (cellule vide),,laissée manquante
+2020,52,ROUG,semaine non rapportée (cellule vide),,laissée manquante
+2019,1,RUBE,semaine non rapportée (cellule vide),,laissée manquante
+2019,2,RUBE,semaine non rapportée (cellule vide),,laissée manquante
+2019,3,RUBE,semaine non rapportée (cellule vide),,laissée manquante
+2020,11,RUBE,semaine non rapportée (cellule vide),,laissée manquante
+2020,12,RUBE,semaine non rapportée (cellule vide),,laissée manquante
+2020,13,RUBE,semaine non rapportée (cellule vide),,laissée manquante
+2020,14,RUBE,semaine non rapportée (cellule vide),,laissée manquante
+2020,15,RUBE,semaine non rapportée (cellule vide),,laissée manquante
+2020,16,RUBE,semaine non rapportée (cellule vide),,laissée manquante
+2020,17,RUBE,semaine non rapportée (cellule vide),,laissée manquante
+2020,18,RUBE,semaine non rapportée (cellule vide),,laissée manquante
+2020,19,RUBE,semaine non rapportée (cellule vide),,laissée manquante
+2020,20,RUBE,semaine non rapportée (cellule vide),,laissée manquante
+2020,21,RUBE,semaine non rapportée (cellule vide),,laissée manquante
+2020,22,RUBE,semaine non rapportée (cellule vide),,laissée manquante
+2020,23,RUBE,semaine non rapportée (cellule vide),,laissée manquante
+2020,24,RUBE,semaine non rapportée (cellule vide),,laissée manquante
+2020,25,RUBE,semaine non rapportée (cellule vide),,laissée manquante
+2020,26,RUBE,semaine non rapportée (cellule vide),,laissée manquante
+2020,35,RUBE,semaine non rapportée (cellule vide),,laissée manquante
+2020,36,RUBE,semaine non rapportée (cellule vide),,laissée manquante
+2020,37,RUBE,semaine non rapportée (cellule vide),,laissée manquante
+2020,38,RUBE,semaine non rapportée (cellule vide),,laissée manquante
+2020,43,RUBE,semaine non rapportée (cellule vide),,laissée manquante
+2020,44,RUBE,semaine non rapportée (cellule vide),,laissée manquante
+2020,45,RUBE,semaine non rapportée (cellule vide),,laissée manquante
+2020,52,RUBE,semaine non rapportée (cellule vide),,laissée manquante
+2020,11,SG,semaine non rapportée (cellule vide),,laissée manquante
+2020,12,SG,semaine non rapportée (cellule vide),,laissée manquante
+2020,13,SG,semaine non rapportée (cellule vide),,laissée manquante
+2020,14,SG,semaine non rapportée (cellule vide),,laissée manquante
+2020,15,SG,semaine non rapportée (cellule vide),,laissée manquante
+2020,16,SG,semaine non rapportée (cellule vide),,laissée manquante
+2020,17,SG,semaine non rapportée (cellule vide),,laissée manquante
+2020,18,SG,semaine non rapportée (cellule vide),,laissée manquante
+2020,19,SG,semaine non rapportée (cellule vide),,laissée manquante
+2020,20,SG,semaine non rapportée (cellule vide),,laissée manquante
+2020,21,SG,semaine non rapportée (cellule vide),,laissée manquante
+2020,22,SG,semaine non rapportée (cellule vide),,laissée manquante
+2020,23,SG,semaine non rapportée (cellule vide),,laissée manquante
+2020,24,SG,semaine non rapportée (cellule vide),,laissée manquante
+2020,25,SG,semaine non rapportée (cellule vide),,laissée manquante
+2020,26,SG,semaine non rapportée (cellule vide),,laissée manquante
+2020,35,SG,semaine non rapportée (cellule vide),,laissée manquante
+2020,36,SG,semaine non rapportée (cellule vide),,laissée manquante
+2020,37,SG,semaine non rapportée (cellule vide),,laissée manquante
+2020,38,SG,semaine non rapportée (cellule vide),,laissée manquante
+2020,43,SG,semaine non rapportée (cellule vide),,laissée manquante
+2020,44,SG,semaine non rapportée (cellule vide),,laissée manquante
+2020,45,SG,semaine non rapportée (cellule vide),,laissée manquante
+2020,52,SG,semaine non rapportée (cellule vide),,laissée manquante
+2020,11,SMEA,semaine non rapportée (cellule vide),,laissée manquante
+2020,12,SMEA,semaine non rapportée (cellule vide),,laissée manquante
+2020,13,SMEA,semaine non rapportée (cellule vide),,laissée manquante
+2020,14,SMEA,semaine non rapportée (cellule vide),,laissée manquante
+2020,15,SMEA,semaine non rapportée (cellule vide),,laissée manquante
+2020,16,SMEA,semaine non rapportée (cellule vide),,laissée manquante
+2020,17,SMEA,semaine non rapportée (cellule vide),,laissée manquante
+2020,18,SMEA,semaine non rapportée (cellule vide),,laissée manquante
+2020,19,SMEA,semaine non rapportée (cellule vide),,laissée manquante
+2020,20,SMEA,semaine non rapportée (cellule vide),,laissée manquante
+2020,21,SMEA,semaine non rapportée (cellule vide),,laissée manquante
+2020,22,SMEA,semaine non rapportée (cellule vide),,laissée manquante
+2020,23,SMEA,semaine non rapportée (cellule vide),,laissée manquante
+2020,24,SMEA,semaine non rapportée (cellule vide),,laissée manquante
+2020,25,SMEA,semaine non rapportée (cellule vide),,laissée manquante
+2020,26,SMEA,semaine non rapportée (cellule vide),,laissée manquante
+2020,35,SMEA,semaine non rapportée (cellule vide),,laissée manquante
+2020,36,SMEA,semaine non rapportée (cellule vide),,laissée manquante
+2020,37,SMEA,semaine non rapportée (cellule vide),,laissée manquante
+2020,38,SMEA,semaine non rapportée (cellule vide),,laissée manquante
+2020,43,SMEA,semaine non rapportée (cellule vide),,laissée manquante
+2020,44,SMEA,semaine non rapportée (cellule vide),,laissée manquante
+2020,45,SMEA,semaine non rapportée (cellule vide),,laissée manquante
+2020,52,SMEA,semaine non rapportée (cellule vide),,laissée manquante
+2020,11,TET,semaine non rapportée (cellule vide),,laissée manquante
+2020,12,TET,semaine non rapportée (cellule vide),,laissée manquante
+2020,13,TET,semaine non rapportée (cellule vide),,laissée manquante
+2020,14,TET,semaine non rapportée (cellule vide),,laissée manquante
+2020,15,TET,semaine non rapportée (cellule vide),,laissée manquante
+2020,16,TET,semaine non rapportée (cellule vide),,laissée manquante
+2020,17,TET,semaine non rapportée (cellule vide),,laissée manquante
+2020,18,TET,semaine non rapportée (cellule vide),,laissée manquante
+2020,19,TET,semaine non rapportée (cellule vide),,laissée manquante
+2020,20,TET,semaine non rapportée (cellule vide),,laissée manquante
+2020,21,TET,semaine non rapportée (cellule vide),,laissée manquante
+2020,22,TET,semaine non rapportée (cellule vide),,laissée manquante
+2020,23,TET,semaine non rapportée (cellule vide),,laissée manquante
+2020,24,TET,semaine non rapportée (cellule vide),,laissée manquante
+2020,25,TET,semaine non rapportée (cellule vide),,laissée manquante
+2020,26,TET,semaine non rapportée (cellule vide),,laissée manquante
+2020,35,TET,semaine non rapportée (cellule vide),,laissée manquante
+2020,36,TET,semaine non rapportée (cellule vide),,laissée manquante
+2020,37,TET,semaine non rapportée (cellule vide),,laissée manquante
+2020,38,TET,semaine non rapportée (cellule vide),,laissée manquante
+2020,43,TET,semaine non rapportée (cellule vide),,laissée manquante
+2020,44,TET,semaine non rapportée (cellule vide),,laissée manquante
+2020,45,TET,semaine non rapportée (cellule vide),,laissée manquante
+2020,52,TET,semaine non rapportée (cellule vide),,laissée manquante
+2020,11,TNN,semaine non rapportée (cellule vide),,laissée manquante
+2020,12,TNN,semaine non rapportée (cellule vide),,laissée manquante
+2020,13,TNN,semaine non rapportée (cellule vide),,laissée manquante
+2020,14,TNN,semaine non rapportée (cellule vide),,laissée manquante
+2020,15,TNN,semaine non rapportée (cellule vide),,laissée manquante
+2020,16,TNN,semaine non rapportée (cellule vide),,laissée manquante
+2020,17,TNN,semaine non rapportée (cellule vide),,laissée manquante
+2020,18,TNN,semaine non rapportée (cellule vide),,laissée manquante
+2020,19,TNN,semaine non rapportée (cellule vide),,laissée manquante
+2020,20,TNN,semaine non rapportée (cellule vide),,laissée manquante
+2020,21,TNN,semaine non rapportée (cellule vide),,laissée manquante
+2020,22,TNN,semaine non rapportée (cellule vide),,laissée manquante
+2020,23,TNN,semaine non rapportée (cellule vide),,laissée manquante
+2020,24,TNN,semaine non rapportée (cellule vide),,laissée manquante
+2020,25,TNN,semaine non rapportée (cellule vide),,laissée manquante
+2020,26,TNN,semaine non rapportée (cellule vide),,laissée manquante
+2020,35,TNN,semaine non rapportée (cellule vide),,laissée manquante
+2020,36,TNN,semaine non rapportée (cellule vide),,laissée manquante
+2020,37,TNN,semaine non rapportée (cellule vide),,laissée manquante
+2020,38,TNN,semaine non rapportée (cellule vide),,laissée manquante
+2020,43,TNN,semaine non rapportée (cellule vide),,laissée manquante
+2020,44,TNN,semaine non rapportée (cellule vide),,laissée manquante
+2020,45,TNN,semaine non rapportée (cellule vide),,laissée manquante
+2020,52,TNN,semaine non rapportée (cellule vide),,laissée manquante
+2020,11,TYPH,semaine non rapportée (cellule vide),,laissée manquante
+2020,12,TYPH,semaine non rapportée (cellule vide),,laissée manquante
+2020,13,TYPH,semaine non rapportée (cellule vide),,laissée manquante
+2020,14,TYPH,semaine non rapportée (cellule vide),,laissée manquante
+2020,15,TYPH,semaine non rapportée (cellule vide),,laissée manquante
+2020,16,TYPH,semaine non rapportée (cellule vide),,laissée manquante
+2020,17,TYPH,semaine non rapportée (cellule vide),,laissée manquante
+2020,18,TYPH,semaine non rapportée (cellule vide),,laissée manquante
+2020,19,TYPH,semaine non rapportée (cellule vide),,laissée manquante
+2020,20,TYPH,semaine non rapportée (cellule vide),,laissée manquante
+2020,21,TYPH,semaine non rapportée (cellule vide),,laissée manquante
+2020,22,TYPH,semaine non rapportée (cellule vide),,laissée manquante
+2020,23,TYPH,semaine non rapportée (cellule vide),,laissée manquante
+2020,24,TYPH,semaine non rapportée (cellule vide),,laissée manquante
+2020,25,TYPH,semaine non rapportée (cellule vide),,laissée manquante
+2020,26,TYPH,semaine non rapportée (cellule vide),,laissée manquante
+2020,35,TYPH,semaine non rapportée (cellule vide),,laissée manquante
+2020,36,TYPH,semaine non rapportée (cellule vide),,laissée manquante
+2020,37,TYPH,semaine non rapportée (cellule vide),,laissée manquante
+2020,38,TYPH,semaine non rapportée (cellule vide),,laissée manquante
+2020,43,TYPH,semaine non rapportée (cellule vide),,laissée manquante
+2020,44,TYPH,semaine non rapportée (cellule vide),,laissée manquante
+2020,45,TYPH,semaine non rapportée (cellule vide),,laissée manquante
+2020,52,TYPH,semaine non rapportée (cellule vide),,laissée manquante
+2019,1,HVA,maladie non disponible cette année (N/A),N/A,laissée manquante
+2019,2,HVA,maladie non disponible cette année (N/A),N/A,laissée manquante
+2019,3,HVA,maladie non disponible cette année (N/A),N/A,laissée manquante
+2019,4,HVA,maladie non disponible cette année (N/A),N/A,laissée manquante
+2019,5,HVA,maladie non disponible cette année (N/A),N/A,laissée manquante
+2019,6,HVA,maladie non disponible cette année (N/A),N/A,laissée manquante
+2019,7,HVA,maladie non disponible cette année (N/A),N/A,laissée manquante
+2019,8,HVA,maladie non disponible cette année (N/A),N/A,laissée manquante
+2019,9,HVA,maladie non disponible cette année (N/A),N/A,laissée manquante
+2019,10,HVA,maladie non disponible cette année (N/A),N/A,laissée manquante
+2019,11,HVA,maladie non disponible cette année (N/A),N/A,laissée manquante
+2019,12,HVA,maladie non disponible cette année (N/A),N/A,laissée manquante
+2019,13,HVA,maladie non disponible cette année (N/A),N/A,laissée manquante
+2019,14,HVA,maladie non disponible cette année (N/A),N/A,laissée manquante
+2019,15,HVA,maladie non disponible cette année (N/A),N/A,laissée manquante
+2019,16,HVA,maladie non disponible cette année (N/A),N/A,laissée manquante
+2019,17,HVA,maladie non disponible cette année (N/A),N/A,laissée manquante
+2019,18,HVA,maladie non disponible cette année (N/A),N/A,laissée manquante
+2019,19,HVA,maladie non disponible cette année (N/A),N/A,laissée manquante
+2019,20,HVA,maladie non disponible cette année (N/A),N/A,laissée manquante
+2019,21,HVA,maladie non disponible cette année (N/A),N/A,laissée manquante
+2019,22,HVA,maladie non disponible cette année (N/A),N/A,laissée manquante
+2019,23,HVA,maladie non disponible cette année (N/A),N/A,laissée manquante
+2019,24,HVA,maladie non disponible cette année (N/A),N/A,laissée manquante
+2019,25,HVA,maladie non disponible cette année (N/A),N/A,laissée manquante
+2019,26,HVA,maladie non disponible cette année (N/A),N/A,laissée manquante
+2019,27,HVA,maladie non disponible cette année (N/A),N/A,laissée manquante
+2019,28,HVA,maladie non disponible cette année (N/A),N/A,laissée manquante
+2019,29,HVA,maladie non disponible cette année (N/A),N/A,laissée manquante
+2019,30,HVA,maladie non disponible cette année (N/A),N/A,laissée manquante
+2019,31,HVA,maladie non disponible cette année (N/A),N/A,laissée manquante
+2019,32,HVA,maladie non disponible cette année (N/A),N/A,laissée manquante
+2019,33,HVA,maladie non disponible cette année (N/A),N/A,laissée manquante
+2019,34,HVA,maladie non disponible cette année (N/A),N/A,laissée manquante
+2019,35,HVA,maladie non disponible cette année (N/A),N/A,laissée manquante
+2019,36,HVA,maladie non disponible cette année (N/A),N/A,laissée manquante
+2019,37,HVA,maladie non disponible cette année (N/A),N/A,laissée manquante
+2019,38,HVA,maladie non disponible cette année (N/A),N/A,laissée manquante
+2019,39,HVA,maladie non disponible cette année (N/A),N/A,laissée manquante
+2019,40,HVA,maladie non disponible cette année (N/A),N/A,laissée manquante
+2019,41,HVA,maladie non disponible cette année (N/A),N/A,laissée manquante
+2019,42,HVA,maladie non disponible cette année (N/A),N/A,laissée manquante
+2019,43,HVA,maladie non disponible cette année (N/A),N/A,laissée manquante
+2019,44,HVA,maladie non disponible cette année (N/A),N/A,laissée manquante
+2019,45,HVA,maladie non disponible cette année (N/A),N/A,laissée manquante
+2019,46,HVA,maladie non disponible cette année (N/A),N/A,laissée manquante
+2019,47,HVA,maladie non disponible cette année (N/A),N/A,laissée manquante
+2019,48,HVA,maladie non disponible cette année (N/A),N/A,laissée manquante
+2019,49,HVA,maladie non disponible cette année (N/A),N/A,laissée manquante
+2019,50,HVA,maladie non disponible cette année (N/A),N/A,laissée manquante
+2019,51,HVA,maladie non disponible cette année (N/A),N/A,laissée manquante
+2019,52,HVA,maladie non disponible cette année (N/A),N/A,laissée manquante
+2020,1,HVA,maladie non disponible cette année (N/A),N/A,laissée manquante
+2020,2,HVA,maladie non disponible cette année (N/A),N/A,laissée manquante
+2020,3,HVA,maladie non disponible cette année (N/A),N/A,laissée manquante
+2020,4,HVA,maladie non disponible cette année (N/A),N/A,laissée manquante
+2020,5,HVA,maladie non disponible cette année (N/A),N/A,laissée manquante
+2020,6,HVA,maladie non disponible cette année (N/A),N/A,laissée manquante
+2020,7,HVA,maladie non disponible cette année (N/A),N/A,laissée manquante
+2020,8,HVA,maladie non disponible cette année (N/A),N/A,laissée manquante
+2020,9,HVA,maladie non disponible cette année (N/A),N/A,laissée manquante
+2020,10,HVA,maladie non disponible cette année (N/A),N/A,laissée manquante
+2020,11,HVA,maladie non disponible cette année (N/A),N/A,laissée manquante
+2020,12,HVA,maladie non disponible cette année (N/A),N/A,laissée manquante
+2020,13,HVA,maladie non disponible cette année (N/A),N/A,laissée manquante
+2020,14,HVA,maladie non disponible cette année (N/A),N/A,laissée manquante
+2020,15,HVA,maladie non disponible cette année (N/A),N/A,laissée manquante
+2020,16,HVA,maladie non disponible cette année (N/A),N/A,laissée manquante
+2020,17,HVA,maladie non disponible cette année (N/A),N/A,laissée manquante
+2020,18,HVA,maladie non disponible cette année (N/A),N/A,laissée manquante
+2020,19,HVA,maladie non disponible cette année (N/A),N/A,laissée manquante
+2020,20,HVA,maladie non disponible cette année (N/A),N/A,laissée manquante
+2020,21,HVA,maladie non disponible cette année (N/A),N/A,laissée manquante
+2020,22,HVA,maladie non disponible cette année (N/A),N/A,laissée manquante
+2020,23,HVA,maladie non disponible cette année (N/A),N/A,laissée manquante
+2020,24,HVA,maladie non disponible cette année (N/A),N/A,laissée manquante
+2020,25,HVA,maladie non disponible cette année (N/A),N/A,laissée manquante
+2020,26,HVA,maladie non disponible cette année (N/A),N/A,laissée manquante
+2020,27,HVA,maladie non disponible cette année (N/A),N/A,laissée manquante
+2020,28,HVA,maladie non disponible cette année (N/A),N/A,laissée manquante
+2020,29,HVA,maladie non disponible cette année (N/A),N/A,laissée manquante
+2020,30,HVA,maladie non disponible cette année (N/A),N/A,laissée manquante
+2020,31,HVA,maladie non disponible cette année (N/A),N/A,laissée manquante
+2020,32,HVA,maladie non disponible cette année (N/A),N/A,laissée manquante
+2020,33,HVA,maladie non disponible cette année (N/A),N/A,laissée manquante
+2020,34,HVA,maladie non disponible cette année (N/A),N/A,laissée manquante
+2020,35,HVA,maladie non disponible cette année (N/A),N/A,laissée manquante
+2020,36,HVA,maladie non disponible cette année (N/A),N/A,laissée manquante
+2020,37,HVA,maladie non disponible cette année (N/A),N/A,laissée manquante
+2020,38,HVA,maladie non disponible cette année (N/A),N/A,laissée manquante
+2020,39,HVA,maladie non disponible cette année (N/A),N/A,laissée manquante
+2020,40,HVA,maladie non disponible cette année (N/A),N/A,laissée manquante
+2020,41,HVA,maladie non disponible cette année (N/A),N/A,laissée manquante
+2020,42,HVA,maladie non disponible cette année (N/A),N/A,laissée manquante
+2020,43,HVA,maladie non disponible cette année (N/A),N/A,laissée manquante
+2020,44,HVA,maladie non disponible cette année (N/A),N/A,laissée manquante
+2020,45,HVA,maladie non disponible cette année (N/A),N/A,laissée manquante
+2020,46,HVA,maladie non disponible cette année (N/A),N/A,laissée manquante
+2020,47,HVA,maladie non disponible cette année (N/A),N/A,laissée manquante
+2020,48,HVA,maladie non disponible cette année (N/A),N/A,laissée manquante
+2020,49,HVA,maladie non disponible cette année (N/A),N/A,laissée manquante
+2020,50,HVA,maladie non disponible cette année (N/A),N/A,laissée manquante
+2020,51,HVA,maladie non disponible cette année (N/A),N/A,laissée manquante
+2020,52,HVA,maladie non disponible cette année (N/A),N/A,laissée manquante
+2023,23,DSA,valeur négative (différence de cumuls),-371,écartée
+2020,6,CHIK,semaine identique à l'année précédente (copier-coller),55,écartée
+2020,7,CHIK,semaine identique à l'année précédente (copier-coller),16,écartée
+2020,6,CHOL,semaine identique à l'année précédente (copier-coller),14,écartée
+2020,7,CHOL,semaine identique à l'année précédente (copier-coller),85,écartée
+2020,6,COQ,semaine identique à l'année précédente (copier-coller),2,écartée
+2020,7,COQ,semaine identique à l'année précédente (copier-coller),3,écartée
+2020,6,DENG,semaine identique à l'année précédente (copier-coller),5728,écartée
+2020,7,DENG,semaine identique à l'année précédente (copier-coller),3667,écartée
+2020,6,DIPH,semaine identique à l'année précédente (copier-coller),2,écartée
+2020,7,DIPH,semaine identique à l'année précédente (copier-coller),3,écartée
+2020,6,DSA,semaine identique à l'année précédente (copier-coller),23,écartée
+2020,7,DSA,semaine identique à l'année précédente (copier-coller),611,écartée
+2020,6,HEPA,semaine identique à l'année précédente (copier-coller),0,écartée
+2020,7,HEPA,semaine identique à l'année précédente (copier-coller),7,écartée
+2020,6,LEPTO,semaine identique à l'année précédente (copier-coller),1,écartée
+2020,7,LEPTO,semaine identique à l'année précédente (copier-coller),55,écartée
+2020,6,MENI,semaine identique à l'année précédente (copier-coller),6,écartée
+2020,7,MENI,semaine identique à l'année précédente (copier-coller),3,écartée
+2020,6,PFA,semaine identique à l'année précédente (copier-coller),42,écartée
+2020,7,PFA,semaine identique à l'année précédente (copier-coller),18,écartée
+2020,6,RAGE,semaine identique à l'année précédente (copier-coller),6,écartée
+2020,7,RAGE,semaine identique à l'année précédente (copier-coller),1,écartée
+2020,6,ROTA,semaine identique à l'année précédente (copier-coller),17,écartée
+2020,7,ROTA,semaine identique à l'année précédente (copier-coller),164,écartée
+2020,6,ROUG,semaine identique à l'année précédente (copier-coller),244,écartée
+2020,7,ROUG,semaine identique à l'année précédente (copier-coller),325,écartée
+2020,6,RUBE,semaine identique à l'année précédente (copier-coller),23,écartée
+2020,7,RUBE,semaine identique à l'année précédente (copier-coller),39,écartée
+2020,6,SG,semaine identique à l'année précédente (copier-coller),2196,écartée
+2020,7,SG,semaine identique à l'année précédente (copier-coller),2432,écartée
+2020,6,SMEA,semaine identique à l'année précédente (copier-coller),58,écartée
+2020,7,SMEA,semaine identique à l'année précédente (copier-coller),75,écartée
+2020,6,TET,semaine identique à l'année précédente (copier-coller),10,écartée
+2020,7,TET,semaine identique à l'année précédente (copier-coller),23,écartée
+2020,6,TNN,semaine identique à l'année précédente (copier-coller),2,écartée
+2020,7,TNN,semaine identique à l'année précédente (copier-coller),0,écartée
+2020,6,TYPH,semaine identique à l'année précédente (copier-coller),20,écartée
+2020,7,TYPH,semaine identique à l'année précédente (copier-coller),680,écartée
+2019,34,CHIK,zéro isolé dans une série habituellement élevée,0,écarté
+2022,25,CHOL,zéro isolé dans une série habituellement élevée,0,écarté
+2023,16,CHOL,zéro isolé dans une série habituellement élevée,0,écarté
+2019,10,DSA,zéro isolé dans une série habituellement élevée,0,écarté
+2023,19,DSA,zéro isolé dans une série habituellement élevée,0,écarté
+2019,10,LEPTO,zéro isolé dans une série habituellement élevée,0,écarté
+2021,11,LEPTO,zéro isolé dans une série habituellement élevée,0,écarté
+2022,19,LEPTO,zéro isolé dans une série habituellement élevée,0,écarté
+2019,10,ROTA,zéro isolé dans une série habituellement élevée,0,écarté
+2019,8,ROUG,zéro isolé dans une série habituellement élevée,0,écarté
+2022,25,CHIK,creux lié à un décalage de notification,0,conservé ; moyenné avec le pic voisin
+2022,27,CHIK,creux lié à un décalage de notification,0,conservé ; moyenné avec le pic voisin
+2023,18,CHIK,creux lié à un décalage de notification,0,conservé ; moyenné avec le pic voisin
+2019,9,CHOL,creux lié à un décalage de notification,0,conservé ; moyenné avec le pic voisin
+2019,31,CHOL,creux lié à un décalage de notification,0,conservé ; moyenné avec le pic voisin
+2019,46,CHOL,creux lié à un décalage de notification,0,conservé ; moyenné avec le pic voisin
+2019,50,CHOL,creux lié à un décalage de notification,1,conservé ; moyenné avec le pic voisin
+2021,45,CHOL,creux lié à un décalage de notification,0,conservé ; moyenné avec le pic voisin
+2022,13,CHOL,creux lié à un décalage de notification,9,conservé ; moyenné avec le pic voisin
+2022,22,CHOL,creux lié à un décalage de notification,7,conservé ; moyenné avec le pic voisin
+2022,31,CHOL,creux lié à un décalage de notification,18,conservé ; moyenné avec le pic voisin
+2022,42,CHOL,creux lié à un décalage de notification,19,conservé ; moyenné avec le pic voisin
+2023,14,CHOL,creux lié à un décalage de notification,6,conservé ; moyenné avec le pic voisin
+2023,18,CHOL,creux lié à un décalage de notification,4,conservé ; moyenné avec le pic voisin
+2023,25,CHOL,creux lié à un décalage de notification,7,conservé ; moyenné avec le pic voisin
+2023,30,CHOL,creux lié à un décalage de notification,7,conservé ; moyenné avec le pic voisin
+2023,37,CHOL,creux lié à un décalage de notification,4,conservé ; moyenné avec le pic voisin
+2023,38,CHOL,creux lié à un décalage de notification,3,conservé ; moyenné avec le pic voisin
+2019,9,DENG,creux lié à un décalage de notification,394,conservé ; moyenné avec le pic voisin
+2019,50,DENG,creux lié à un décalage de notification,764,conservé ; moyenné avec le pic voisin
+2021,6,DENG,creux lié à un décalage de notification,0,conservé ; moyenné avec le pic voisin
+2022,21,DENG,creux lié à un décalage de notification,179,conservé ; moyenné avec le pic voisin
+2022,26,DENG,creux lié à un décalage de notification,393,conservé ; moyenné avec le pic voisin
+2022,32,DENG,creux lié à un décalage de notification,259,conservé ; moyenné avec le pic voisin
+2022,35,DENG,creux lié à un décalage de notification,309,conservé ; moyenné avec le pic voisin
+2022,37,DENG,creux lié à un décalage de notification,362,conservé ; moyenné avec le pic voisin
+2022,39,DENG,creux lié à un décalage de notification,248,conservé ; moyenné avec le pic voisin
+2022,41,DENG,creux lié à un décalage de notification,143,conservé ; moyenné avec le pic voisin
+2023,18,DENG,creux lié à un décalage de notification,85,conservé ; moyenné avec le pic voisin
+2019,6,DSA,creux lié à un décalage de notification,23,conservé ; moyenné avec le pic voisin
+2019,8,DSA,creux lié à un décalage de notification,0,conservé ; moyenné avec le pic voisin
+2019,50,DSA,creux lié à un décalage de notification,20,conservé ; moyenné avec le pic voisin
+2021,6,DSA,creux lié à un décalage de notification,4,conservé ; moyenné avec le pic voisin
+2022,1,DSA,creux lié à un décalage de notification,8,conservé ; moyenné avec le pic voisin
+2022,25,DSA,creux lié à un décalage de notification,17,conservé ; moyenné avec le pic voisin
+2023,33,DSA,creux lié à un décalage de notification,0,conservé ; moyenné avec le pic voisin
+2022,22,HVA,creux lié à un décalage de notification,0,conservé ; moyenné avec le pic voisin
+2022,35,HVA,creux lié à un décalage de notification,0,conservé ; moyenné avec le pic voisin
+2023,20,HVA,creux lié à un décalage de notification,5,conservé ; moyenné avec le pic voisin
+2023,26,HVA,creux lié à un décalage de notification,0,conservé ; moyenné avec le pic voisin
+2023,31,HVA,creux lié à un décalage de notification,0,conservé ; moyenné avec le pic voisin
+2019,6,LEPTO,creux lié à un décalage de notification,1,conservé ; moyenné avec le pic voisin
+2021,26,LEPTO,creux lié à un décalage de notification,2,conservé ; moyenné avec le pic voisin
+2021,35,LEPTO,creux lié à un décalage de notification,2,conservé ; moyenné avec le pic voisin
+2022,26,LEPTO,creux lié à un décalage de notification,7,conservé ; moyenné avec le pic voisin
+2022,28,LEPTO,creux lié à un décalage de notification,6,conservé ; moyenné avec le pic voisin
+2022,33,LEPTO,creux lié à un décalage de notification,5,conservé ; moyenné avec le pic voisin
+2022,37,LEPTO,creux lié à un décalage de notification,12,conservé ; moyenné avec le pic voisin
+2022,39,LEPTO,creux lié à un décalage de notification,7,conservé ; moyenné avec le pic voisin
+2023,1,LEPTO,creux lié à un décalage de notification,14,conservé ; moyenné avec le pic voisin
+2020,28,PFA,creux lié à un décalage de notification,3,conservé ; moyenné avec le pic voisin
+2022,15,PFA,creux lié à un décalage de notification,0,conservé ; moyenné avec le pic voisin
+2023,32,PFA,creux lié à un décalage de notification,0,conservé ; moyenné avec le pic voisin
+2019,1,ROTA,creux lié à un décalage de notification,0,conservé ; moyenné avec le pic voisin
+2019,8,ROTA,creux lié à un décalage de notification,0,conservé ; moyenné avec le pic voisin
+2021,16,ROTA,creux lié à un décalage de notification,0,conservé ; moyenné avec le pic voisin
+2022,22,ROTA,creux lié à un décalage de notification,0,conservé ; moyenné avec le pic voisin
+2022,28,ROTA,creux lié à un décalage de notification,0,conservé ; moyenné avec le pic voisin
+2022,32,ROTA,creux lié à un décalage de notification,19,conservé ; moyenné avec le pic voisin
+2022,40,ROTA,creux lié à un décalage de notification,3,conservé ; moyenné avec le pic voisin
+2023,2,ROTA,creux lié à un décalage de notification,1,conservé ; moyenné avec le pic voisin
+2019,31,ROUG,creux lié à un décalage de notification,0,conservé ; moyenné avec le pic voisin
+2019,50,ROUG,creux lié à un décalage de notification,27,conservé ; moyenné avec le pic voisin
+2020,1,ROUG,creux lié à un décalage de notification,19,conservé ; moyenné avec le pic voisin
+2022,41,ROUG,creux lié à un décalage de notification,0,conservé ; moyenné avec le pic voisin
+2022,43,ROUG,creux lié à un décalage de notification,0,conservé ; moyenné avec le pic voisin
+2023,22,ROUG,creux lié à un décalage de notification,0,conservé ; moyenné avec le pic voisin
+2019,4,RUBE,creux lié à un décalage de notification,1,conservé ; moyenné avec le pic voisin
+2019,9,SG,creux lié à un décalage de notification,0,conservé ; moyenné avec le pic voisin
+2019,33,SG,creux lié à un décalage de notification,0,conservé ; moyenné avec le pic voisin
+2022,22,SG,creux lié à un décalage de notification,0,conservé ; moyenné avec le pic voisin
+2022,25,SG,creux lié à un décalage de notification,162,conservé ; moyenné avec le pic voisin
+2022,26,SG,creux lié à un décalage de notification,0,conservé ; moyenné avec le pic voisin
+2022,27,SG,creux lié à un décalage de notification,0,conservé ; moyenné avec le pic voisin
+2022,51,SG,creux lié à un décalage de notification,277,conservé ; moyenné avec le pic voisin
+2023,5,SG,creux lié à un décalage de notification,197,conservé ; moyenné avec le pic voisin
+2020,33,SMEA,creux lié à un décalage de notification,0,conservé ; moyenné avec le pic voisin
+2021,12,SMEA,creux lié à un décalage de notification,3,conservé ; moyenné avec le pic voisin
+2021,19,SMEA,creux lié à un décalage de notification,3,conservé ; moyenné avec le pic voisin
+2021,39,SMEA,creux lié à un décalage de notification,6,conservé ; moyenné avec le pic voisin
+2022,22,SMEA,creux lié à un décalage de notification,10,conservé ; moyenné avec le pic voisin
+2022,25,SMEA,creux lié à un décalage de notification,2,conservé ; moyenné avec le pic voisin
+2022,27,SMEA,creux lié à un décalage de notification,6,conservé ; moyenné avec le pic voisin
+2022,29,SMEA,creux lié à un décalage de notification,7,conservé ; moyenné avec le pic voisin
+2022,31,SMEA,creux lié à un décalage de notification,13,conservé ; moyenné avec le pic voisin
+2022,36,SMEA,creux lié à un décalage de notification,7,conservé ; moyenné avec le pic voisin
+2023,27,SMEA,creux lié à un décalage de notification,6,conservé ; moyenné avec le pic voisin
+2023,30,SMEA,creux lié à un décalage de notification,0,conservé ; moyenné avec le pic voisin
+2019,6,TYPH,creux lié à un décalage de notification,20,conservé ; moyenné avec le pic voisin
+2019,9,TYPH,creux lié à un décalage de notification,0,conservé ; moyenné avec le pic voisin
+2019,46,TYPH,creux lié à un décalage de notification,0,conservé ; moyenné avec le pic voisin
+2019,50,TYPH,creux lié à un décalage de notification,26,conservé ; moyenné avec le pic voisin
+2021,11,TYPH,creux lié à un décalage de notification,0,conservé ; moyenné avec le pic voisin
+2022,1,TYPH,creux lié à un décalage de notification,6,conservé ; moyenné avec le pic voisin
+2022,25,TYPH,creux lié à un décalage de notification,12,conservé ; moyenné avec le pic voisin
+2022,29,TYPH,creux lié à un décalage de notification,17,conservé ; moyenné avec le pic voisin
+2022,48,TYPH,creux lié à un décalage de notification,0,conservé ; moyenné avec le pic voisin
+2022,51,TYPH,creux lié à un décalage de notification,14,conservé ; moyenné avec le pic voisin
+2022,24,CHIK,pic de rattrapage / double déclaration,70,conservé ; moyenné avec le(s) creux voisin(s)
+2022,28,CHIK,pic de rattrapage / double déclaration,54,conservé ; moyenné avec le(s) creux voisin(s)
+2023,19,CHIK,pic de rattrapage / double déclaration,67,conservé ; moyenné avec le(s) creux voisin(s)
+2019,10,CHOL,pic de rattrapage / double déclaration,704,conservé ; moyenné avec le(s) creux voisin(s)
+2019,30,CHOL,pic de rattrapage / double déclaration,432,conservé ; moyenné avec le(s) creux voisin(s)
+2019,45,CHOL,pic de rattrapage / double déclaration,110,conservé ; moyenné avec le(s) creux voisin(s)
+2019,51,CHOL,pic de rattrapage / double déclaration,94,conservé ; moyenné avec le(s) creux voisin(s)
+2021,46,CHOL,pic de rattrapage / double déclaration,103,conservé ; moyenné avec le(s) creux voisin(s)
+2022,12,CHOL,pic de rattrapage / double déclaration,213,conservé ; moyenné avec le(s) creux voisin(s)
+2022,23,CHOL,pic de rattrapage / double déclaration,189,conservé ; moyenné avec le(s) creux voisin(s)
+2022,32,CHOL,pic de rattrapage / double déclaration,313,conservé ; moyenné avec le(s) creux voisin(s)
+2022,43,CHOL,pic de rattrapage / double déclaration,329,conservé ; moyenné avec le(s) creux voisin(s)
+2023,13,CHOL,pic de rattrapage / double déclaration,80,conservé ; moyenné avec le(s) creux voisin(s)
+2023,19,CHOL,pic de rattrapage / double déclaration,218,conservé ; moyenné avec le(s) creux voisin(s)
+2023,24,CHOL,pic de rattrapage / double déclaration,130,conservé ; moyenné avec le(s) creux voisin(s)
+2023,31,CHOL,pic de rattrapage / double déclaration,170,conservé ; moyenné avec le(s) creux voisin(s)
+2023,39,CHOL,pic de rattrapage / double déclaration,261,conservé ; moyenné avec le(s) creux voisin(s)
+2019,10,DENG,pic de rattrapage / double déclaration,7508,conservé ; moyenné avec le(s) creux voisin(s)
+2019,51,DENG,pic de rattrapage / double déclaration,8956,conservé ; moyenné avec le(s) creux voisin(s)
+2021,7,DENG,pic de rattrapage / double déclaration,3646,conservé ; moyenné avec le(s) creux voisin(s)
+2022,20,DENG,pic de rattrapage / double déclaration,7250,conservé ; moyenné avec le(s) creux voisin(s)
+2022,25,DENG,pic de rattrapage / double déclaration,13175,conservé ; moyenné avec le(s) creux voisin(s)
+2022,31,DENG,pic de rattrapage / double déclaration,15907,conservé ; moyenné avec le(s) creux voisin(s)
+2022,34,DENG,pic de rattrapage / double déclaration,16995,conservé ; moyenné avec le(s) creux voisin(s)
+2022,36,DENG,pic de rattrapage / double déclaration,14944,conservé ; moyenné avec le(s) creux voisin(s)
+2022,38,DENG,pic de rattrapage / double déclaration,12029,conservé ; moyenné avec le(s) creux voisin(s)
+2022,40,DENG,pic de rattrapage / double déclaration,8595,conservé ; moyenné avec le(s) creux voisin(s)
+2023,19,DENG,pic de rattrapage / double déclaration,8077,conservé ; moyenné avec le(s) creux voisin(s)
+2019,5,DSA,pic de rattrapage / double déclaration,812,conservé ; moyenné avec le(s) creux voisin(s)
+2019,9,DSA,pic de rattrapage / double déclaration,1004,conservé ; moyenné avec le(s) creux voisin(s)
+2019,51,DSA,pic de rattrapage / double déclaration,350,conservé ; moyenné avec le(s) creux voisin(s)
+2021,7,DSA,pic de rattrapage / double déclaration,184,conservé ; moyenné avec le(s) creux voisin(s)
+2021,52,DSA,pic de rattrapage / double déclaration,152,conservé ; moyenné avec le(s) creux voisin(s)
+2022,24,DSA,pic de rattrapage / double déclaration,462,conservé ; moyenné avec le(s) creux voisin(s)
+2023,34,DSA,pic de rattrapage / double déclaration,603,conservé ; moyenné avec le(s) creux voisin(s)
+2022,23,HVA,pic de rattrapage / double déclaration,61,conservé ; moyenné avec le(s) creux voisin(s)
+2022,34,HVA,pic de rattrapage / double déclaration,126,conservé ; moyenné avec le(s) creux voisin(s)
+2023,19,HVA,pic de rattrapage / double déclaration,196,conservé ; moyenné avec le(s) creux voisin(s)
+2023,27,HVA,pic de rattrapage / double déclaration,21,conservé ; moyenné avec le(s) creux voisin(s)
+2023,32,HVA,pic de rattrapage / double déclaration,25,conservé ; moyenné avec le(s) creux voisin(s)
+2019,5,LEPTO,pic de rattrapage / double déclaration,83,conservé ; moyenné avec le(s) creux voisin(s)
+2021,25,LEPTO,pic de rattrapage / double déclaration,87,conservé ; moyenné avec le(s) creux voisin(s)
+2021,36,LEPTO,pic de rattrapage / double déclaration,35,conservé ; moyenné avec le(s) creux voisin(s)
+2022,27,LEPTO,pic de rattrapage / double déclaration,111,conservé ; moyenné avec le(s) creux voisin(s)
+2022,29,LEPTO,pic de rattrapage / double déclaration,94,conservé ; moyenné avec le(s) creux voisin(s)
+2022,34,LEPTO,pic de rattrapage / double déclaration,303,conservé ; moyenné avec le(s) creux voisin(s)
+2022,36,LEPTO,pic de rattrapage / double déclaration,289,conservé ; moyenné avec le(s) creux voisin(s)
+2022,38,LEPTO,pic de rattrapage / double déclaration,218,conservé ; moyenné avec le(s) creux voisin(s)
+2022,52,LEPTO,pic de rattrapage / double déclaration,408,conservé ; moyenné avec le(s) creux voisin(s)
+2020,29,PFA,pic de rattrapage / double déclaration,62,conservé ; moyenné avec le(s) creux voisin(s)
+2022,16,PFA,pic de rattrapage / double déclaration,43,conservé ; moyenné avec le(s) creux voisin(s)
+2023,31,PFA,pic de rattrapage / double déclaration,55,conservé ; moyenné avec le(s) creux voisin(s)
+2019,2,ROTA,pic de rattrapage / double déclaration,43,conservé ; moyenné avec le(s) creux voisin(s)
+2019,9,ROTA,pic de rattrapage / double déclaration,272,conservé ; moyenné avec le(s) creux voisin(s)
+2021,17,ROTA,pic de rattrapage / double déclaration,35,conservé ; moyenné avec le(s) creux voisin(s)
+2022,23,ROTA,pic de rattrapage / double déclaration,301,conservé ; moyenné avec le(s) creux voisin(s)
+2022,29,ROTA,pic de rattrapage / double déclaration,341,conservé ; moyenné avec le(s) creux voisin(s)
+2022,31,ROTA,pic de rattrapage / double déclaration,389,conservé ; moyenné avec le(s) creux voisin(s)
+2022,41,ROTA,pic de rattrapage / double déclaration,327,conservé ; moyenné avec le(s) creux voisin(s)
+2023,3,ROTA,pic de rattrapage / double déclaration,130,conservé ; moyenné avec le(s) creux voisin(s)
+2019,32,ROUG,pic de rattrapage / double déclaration,435,conservé ; moyenné avec le(s) creux voisin(s)
+2019,49,ROUG,pic de rattrapage / double déclaration,1572,conservé ; moyenné avec le(s) creux voisin(s)
+2019,52,ROUG,pic de rattrapage / double déclaration,420,conservé ; moyenné avec le(s) creux voisin(s)
+2022,42,ROUG,pic de rattrapage / double déclaration,33,conservé ; moyenné avec le(s) creux voisin(s)
+2022,44,ROUG,pic de rattrapage / double déclaration,25,conservé ; moyenné avec le(s) creux voisin(s)
+2023,21,ROUG,pic de rattrapage / double déclaration,54,conservé ; moyenné avec le(s) creux voisin(s)
+2019,5,RUBE,pic de rattrapage / double déclaration,55,conservé ; moyenné avec le(s) creux voisin(s)
+2019,10,SG,pic de rattrapage / double déclaration,9405,conservé ; moyenné avec le(s) creux voisin(s)
+2019,34,SG,pic de rattrapage / double déclaration,5214,conservé ; moyenné avec le(s) creux voisin(s)
+2022,23,SG,pic de rattrapage / double déclaration,3265,conservé ; moyenné avec le(s) creux voisin(s)
+2022,28,SG,pic de rattrapage / double déclaration,13643,conservé ; moyenné avec le(s) creux voisin(s)
+2022,50,SG,pic de rattrapage / double déclaration,6210,conservé ; moyenné avec le(s) creux voisin(s)
+2023,6,SG,pic de rattrapage / double déclaration,6855,conservé ; moyenné avec le(s) creux voisin(s)
+2020,32,SMEA,pic de rattrapage / double déclaration,102,conservé ; moyenné avec le(s) creux voisin(s)
+2021,13,SMEA,pic de rattrapage / double déclaration,68,conservé ; moyenné avec le(s) creux voisin(s)
+2021,20,SMEA,pic de rattrapage / double déclaration,109,conservé ; moyenné avec le(s) creux voisin(s)
+2021,38,SMEA,pic de rattrapage / double déclaration,86,conservé ; moyenné avec le(s) creux voisin(s)
+2022,23,SMEA,pic de rattrapage / double déclaration,110,conservé ; moyenné avec le(s) creux voisin(s)
+2022,26,SMEA,pic de rattrapage / double déclaration,165,conservé ; moyenné avec le(s) creux voisin(s)
+2022,28,SMEA,pic de rattrapage / double déclaration,140,conservé ; moyenné avec le(s) creux voisin(s)
+2022,30,SMEA,pic de rattrapage / double déclaration,182,conservé ; moyenné avec le(s) creux voisin(s)
+2022,32,SMEA,pic de rattrapage / double déclaration,221,conservé ; moyenné avec le(s) creux voisin(s)
+2022,37,SMEA,pic de rattrapage / double déclaration,215,conservé ; moyenné avec le(s) creux voisin(s)
+2023,28,SMEA,pic de rattrapage / double déclaration,174,conservé ; moyenné avec le(s) creux voisin(s)
+2023,31,SMEA,pic de rattrapage / double déclaration,264,conservé ; moyenné avec le(s) creux voisin(s)
+2019,7,TYPH,pic de rattrapage / double déclaration,680,conservé ; moyenné avec le(s) creux voisin(s)
+2019,10,TYPH,pic de rattrapage / double déclaration,939,conservé ; moyenné avec le(s) creux voisin(s)
+2019,47,TYPH,pic de rattrapage / double déclaration,1228,conservé ; moyenné avec le(s) creux voisin(s)
+2019,51,TYPH,pic de rattrapage / double déclaration,558,conservé ; moyenné avec le(s) creux voisin(s)
+2021,12,TYPH,pic de rattrapage / double déclaration,199,conservé ; moyenné avec le(s) creux voisin(s)
+2021,52,TYPH,pic de rattrapage / double déclaration,155,conservé ; moyenné avec le(s) creux voisin(s)
+2022,24,TYPH,pic de rattrapage / double déclaration,802,conservé ; moyenné avec le(s) creux voisin(s)
+2022,28,TYPH,pic de rattrapage / double déclaration,698,conservé ; moyenné avec le(s) creux voisin(s)
+2022,49,TYPH,pic de rattrapage / double déclaration,1268,conservé ; moyenné avec le(s) creux voisin(s)
+2022,50,TYPH,pic de rattrapage / double déclaration,527,conservé ; moyenné avec le(s) creux voisin(s)
+2019,6,CHIK,valeur atypique (score robuste > 6.0),55,conservée ; à vérifier
+2019,26,CHIK,valeur atypique (score robuste > 6.0),88,conservée ; à vérifier
+2019,28,CHIK,valeur atypique (score robuste > 6.0),104,conservée ; à vérifier
+2019,29,CHIK,valeur atypique (score robuste > 6.0),54,conservée ; à vérifier
+2019,31,CHIK,valeur atypique (score robuste > 6.0),108,conservée ; à vérifier
+2019,32,CHIK,valeur atypique (score robuste > 6.0),94,conservée ; à vérifier
+2019,37,CHIK,valeur atypique (score robuste > 6.0),52,conservée ; à vérifier
+2019,42,CHIK,valeur atypique (score robuste > 6.0),99,conservée ; à vérifier
+2022,22,CHIK,valeur atypique (score robuste > 6.0),28,conservée ; à vérifier
+2022,23,CHIK,valeur atypique (score robuste > 6.0),70,conservée ; à vérifier
+2022,26,CHIK,valeur atypique (score robuste > 6.0),44,conservée ; à vérifier
+2022,30,CHIK,valeur atypique (score robuste > 6.0),54,conservée ; à vérifier
+2022,32,CHIK,valeur atypique (score robuste > 6.0),26,conservée ; à vérifier
+2022,35,CHIK,valeur atypique (score robuste > 6.0),77,conservée ; à vérifier
+2022,37,CHIK,valeur atypique (score robuste > 6.0),23,conservée ; à vérifier
+2022,47,CHIK,valeur atypique (score robuste > 6.0),23,conservée ; à vérifier
+2023,32,CHIK,valeur atypique (score robuste > 6.0),363,conservée ; à vérifier
+2021,43,CHOL,valeur atypique (score robuste > 6.0),99,conservée ; à vérifier
+2023,21,CHOL,valeur atypique (score robuste > 6.0),331,conservée ; à vérifier
+2020,10,DSA,valeur atypique (score robuste > 6.0),585,conservée ; à vérifier
+2021,20,DSA,valeur atypique (score robuste > 6.0),416,conservée ; à vérifier
+2023,22,DSA,valeur atypique (score robuste > 6.0),1346,conservée ; à vérifier
+2019,13,HEPA,valeur atypique (score robuste > 6.0),25,conservée ; à vérifier
+2019,25,HEPA,valeur atypique (score robuste > 6.0),404,conservée ; à vérifier
+2019,29,HEPA,valeur atypique (score robuste > 6.0),459,conservée ; à vérifier
+2019,31,HEPA,valeur atypique (score robuste > 6.0),517,conservée ; à vérifier
+2023,24,HVA,valeur atypique (score robuste > 6.0),268,conservée ; à vérifier
+2020,49,LEPTO,valeur atypique (score robuste > 6.0),368,conservée ; à vérifier
+2021,32,LEPTO,valeur atypique (score robuste > 6.0),204,conservée ; à vérifier
+2022,46,LEPTO,valeur atypique (score robuste > 6.0),315,conservée ; à vérifier
+2022,47,LEPTO,valeur atypique (score robuste > 6.0),301,conservée ; à vérifier
+2019,10,MENI,valeur atypique (score robuste > 6.0),28,conservée ; à vérifier
+2021,8,MENI,valeur atypique (score robuste > 6.0),332,conservée ; à vérifier
+2019,9,PFA,valeur atypique (score robuste > 6.0),133,conservée ; à vérifier
+2020,10,PFA,valeur atypique (score robuste > 6.0),76,conservée ; à vérifier
+2019,31,ROTA,valeur atypique (score robuste > 6.0),358,conservée ; à vérifier
+2020,3,ROTA,valeur atypique (score robuste > 6.0),105,conservée ; à vérifier
+2020,4,ROTA,valeur atypique (score robuste > 6.0),110,conservée ; à vérifier
+2020,10,ROTA,valeur atypique (score robuste > 6.0),107,conservée ; à vérifier
+2019,10,ROUG,valeur atypique (score robuste > 6.0),16020,conservée ; à vérifier
+2019,11,ROUG,valeur atypique (score robuste > 6.0),3710,conservée ; à vérifier
+2019,12,ROUG,valeur atypique (score robuste > 6.0),2917,conservée ; à vérifier
+2019,14,ROUG,valeur atypique (score robuste > 6.0),3049,conservée ; à vérifier
+2019,47,ROUG,valeur atypique (score robuste > 6.0),2329,conservée ; à vérifier
+2020,2,ROUG,valeur atypique (score robuste > 6.0),298,conservée ; à vérifier
+2020,3,ROUG,valeur atypique (score robuste > 6.0),256,conservée ; à vérifier
+2020,4,ROUG,valeur atypique (score robuste > 6.0),349,conservée ; à vérifier
+2020,5,ROUG,valeur atypique (score robuste > 6.0),267,conservée ; à vérifier
+2020,8,ROUG,valeur atypique (score robuste > 6.0),347,conservée ; à vérifier
+2020,9,ROUG,valeur atypique (score robuste > 6.0),391,conservée ; à vérifier
+2020,10,ROUG,valeur atypique (score robuste > 6.0),284,conservée ; à vérifier
+2019,6,RUBE,valeur atypique (score robuste > 6.0),23,conservée ; à vérifier
+2019,7,RUBE,valeur atypique (score robuste > 6.0),39,conservée ; à vérifier
+2019,9,RUBE,valeur atypique (score robuste > 6.0),186,conservée ; à vérifier
+2020,3,RUBE,valeur atypique (score robuste > 6.0),22,conservée ; à vérifier
+2020,4,RUBE,valeur atypique (score robuste > 6.0),20,conservée ; à vérifier
+2020,8,RUBE,valeur atypique (score robuste > 6.0),31,conservée ; à vérifier
+2020,9,RUBE,valeur atypique (score robuste > 6.0),45,conservée ; à vérifier
+2020,10,RUBE,valeur atypique (score robuste > 6.0),37,conservée ; à vérifier
+2023,41,SMEA,valeur atypique (score robuste > 6.0),1160,conservée ; à vérifier
+2019,46,TET,valeur atypique (score robuste > 6.0),22,conservée ; à vérifier
+2021,33,TET,valeur atypique (score robuste > 6.0),39,conservée ; à vérifier
+2023,20,TNN,valeur atypique (score robuste > 6.0),22,conservée ; à vérifier
+2020,2,TYPH,valeur atypique (score robuste > 6.0),562,conservée ; à vérifier
+2020,10,TYPH,valeur atypique (score robuste > 6.0),561,conservée ; à vérifier

@@ -1,0 +1,61 @@
+# Paramètres du projet. Tous les choix méthodologiques sont ici, pas dans le code.
+
+source:
+  fichier_brut: data/raw/Diseases_Data_for_NBL.csv
+  population: data/raw/population_philippines_banque_mondiale.csv
+  base_sql: data/processed/surveillance.db
+  valeur_non_disponible: "N/A"      # maladie non surveillée / non publiée cette année-là
+
+# Libellés français, code court et groupe épidémiologique de chaque maladie
+maladies:
+  "Acute Flaccid Paralysis (AFP)":                 {code: PFA,   libelle: "Paralysie flasque aiguë (PFA)",           groupe: "Évitables par la vaccination"}
+  "Diphtheria":                                    {code: DIPH,  libelle: "Diphtérie",                               groupe: "Évitables par la vaccination"}
+  "Measles":                                       {code: ROUG,  libelle: "Rougeole",                                groupe: "Évitables par la vaccination"}
+  "Rubella":                                       {code: RUBE,  libelle: "Rubéole",                                 groupe: "Évitables par la vaccination"}
+  "Neonatal Tetanus":                              {code: TNN,   libelle: "Tétanos néonatal",                        groupe: "Évitables par la vaccination"}
+  "Non-neonatal Tetanus":                          {code: TET,   libelle: "Tétanos non néonatal",                    groupe: "Évitables par la vaccination"}
+  "Pertussis":                                     {code: COQ,   libelle: "Coqueluche",                              groupe: "Évitables par la vaccination"}
+  "Chikungunya":                                   {code: CHIK,  libelle: "Chikungunya",                             groupe: "Transmission vectorielle"}
+  "Dengue":                                        {code: DENG,  libelle: "Dengue",                                  groupe: "Transmission vectorielle"}
+  "Leptospirosis":                                 {code: LEPTO, libelle: "Leptospirose",                            groupe: "Zoonoses"}
+  "Rabies":                                        {code: RAGE,  libelle: "Rage",                                    groupe: "Zoonoses"}
+  "Acute Bloody Diarrhea":                         {code: DSA,   libelle: "Diarrhée sanglante aiguë",                groupe: "Transmission hydrique et alimentaire"}
+  "Acute Viral Hepatitis":                         {code: HVA,   libelle: "Hépatite virale aiguë",                   groupe: "Transmission hydrique et alimentaire"}
+  "Hepatitis A":                                   {code: HEPA,  libelle: "Hépatite A",                              groupe: "Transmission hydrique et alimentaire"}
+  "Cholera":                                       {code: CHOL,  libelle: "Choléra",                                 groupe: "Transmission hydrique et alimentaire"}
+  "Rotavirus":                                     {code: ROTA,  libelle: "Rotavirus",                               groupe: "Transmission hydrique et alimentaire"}
+  "Typhoid Fever":                                 {code: TYPH,  libelle: "Fièvre typhoïde",                         groupe: "Transmission hydrique et alimentaire"}
+  "Acute Meningitis Encephalitis Syndrome (AMES)": {code: SMEA,  libelle: "Syndrome méningo-encéphalitique aigu",    groupe: "Neurologiques et respiratoires"}
+  "Influenza-Like Illness (ILI)":                  {code: SG,    libelle: "Syndrome grippal",                        groupe: "Neurologiques et respiratoires"}
+  "Meningoccocal Disease":                         {code: MENI,  libelle: "Méningococcie",                           groupe: "Neurologiques et respiratoires"}
+
+controle_qualite:
+  # Semaine « copiée » : au moins N maladies (non nulles) ont exactement la même valeur que la même semaine de l'année précédente
+  seuil_copie_maladies: 12
+  # Décalages de notification, jugés par rapport à la médiane locale (± N semaines valides)
+  fenetre_mediane_locale: 4
+  mediane_min_zero_suspect: 20   # règles appliquées seulement si la médiane locale est >= 20 cas
+  facteur_creux: 0.15            # creux : valeur <= 15 % de la médiane locale (0 inclus)
+  facteur_rattrapage: 1.5        # pic : valeur > 1,5 × la médiane locale
+  # Valeur atypique (à vérifier, non corrigée) : score robuste |x - médiane| / (1,4826 × MAD) au-delà de ce seuil
+  seuil_score_robuste: 6.0
+  effectif_min_atypique: 20
+
+alertes:
+  # Méthode EARS C2 (CDC) : référence = 7 semaines, séparées de 2 semaines de la semaine testée
+  ears_c2:
+    semaines_reference: 7
+    decalage: 2
+    seuil: 3.0              # alerte si (x - moyenne) / écart-type > 3
+    ecart_type_min: 0.5     # évite les divisions par ~0 pour les maladies rares
+    cas_min: 5              # pas d'alerte en dessous de 5 cas dans la semaine
+  canal_endemique:
+    annees_reference_exclues: [2020, 2021]   # années COVID-19 : notification fortement perturbée
+    fenetre_semaines: 2                      # ± 2 semaines autour de la semaine testée
+    k_alerte: 2.0                            # alerte si cas > moyenne + 2 écarts-types
+    cas_min: 5
+
+# Événements réels, documentés par le ministère de la Santé, utilisés pour valider la détection
+evenements_reference:
+  - {maladie: "Measles", annee: 2019, semaine_annonce: 6,  libelle_court: "déclaration\nde flambée", description: "Flambée de rougeole déclarée par le DOH en février 2019"}
+  - {maladie: "Dengue",  annee: 2019, semaine_annonce: 29, libelle_court: "alerte\nnationale", description: "Alerte nationale dengue (mi-juillet 2019), puis épidémie nationale déclarée le 6 août 2019"}

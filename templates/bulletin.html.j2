@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bulletin et rapport d'analyse — surveillance des maladies à déclaration obligatoire — {{ b.annee }}-S{{ '%02d' % b.semaine }}</title>
+<style>
+  :root { --bleu:#257de0; --texte:#191919; --texte2:#666; --ligne:#e5e5e5; --fond:#f5f6f8; }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: "Segoe UI", system-ui, -apple-system, Roboto, sans-serif; color: var(--texte); background: var(--fond); line-height: 1.5; }
+  main { max-width: 920px; margin: 0 auto; background: #fff; padding: 34px 44px 50px; }
+  header { border-bottom: 3px solid var(--bleu); padding-bottom: 12px; margin-bottom: 16px; }
+  h1 { font-size: 22px; margin: 0 0 6px; } h2 { font-size: 16px; color: var(--bleu); margin: 30px 0 10px; border-bottom: 1px solid var(--ligne); padding-bottom: 4px; }
+  h3 { font-size: 14px; margin: 18px 0 6px; }
+  .meta { color: var(--texte2); font-size: 13px; }
+  .note { background: #eef5fd; border-left: 4px solid var(--bleu); padding: 8px 12px; font-size: 13px; margin: 12px 0; }
+  table { border-collapse: collapse; width: 100%; font-size: 12.5px; margin: 8px 0 4px; }
+  th { text-align: left; color: var(--texte2); font-weight: 600; border-bottom: 1px solid #ccc; padding: 5px 6px; vertical-align: bottom; }
+  td { border-bottom: 1px solid var(--ligne); padding: 5px 6px; }
+  .num { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
+  .sig { display: inline-block; padding: 0 7px; border-radius: 9px; font-size: 11px; font-weight: 600; background: #fbe3e3; color: #a32021; }
+  .haut { color: #b3470f; font-weight: 600; } .bas { color: #1b64be; }
+  img { max-width: 100%; display: block; margin: 8px 0; }
+  ul li { margin-bottom: 5px; }
+  footer { margin-top: 34px; font-size: 11.5px; color: var(--texte2); border-top: 1px solid var(--ligne); padding-top: 10px; }
+  @media print { body { background: #fff; } main { padding: 0; } h2 { break-after: avoid; } table, img { break-inside: avoid; } }
+  @media (max-width: 700px) { main { padding: 18px; } }
+</style>
+</head>
+<body>
+<main>
+<header>
+  <h1>Surveillance des maladies à déclaration obligatoire — bulletin et rapport d'analyse</h1>
+  <div class="meta">Philippines · données nationales hebdomadaires 2019 – 2023 (PIDSR / EDCS) · bulletin de la semaine <b>{{ b.annee }}-S{{ '%02d' % b.semaine }}</b></div>
+  <div class="note">Analyse indépendante réalisée à des fins de démonstration méthodologique à partir de données publiques (Parreño, Mendeley Data, DOI 10.17632/v98325dpxv.1, licence CC BY 4.0) ; ce document n'est pas une publication officielle du ministère de la Santé des Philippines. <a href="index.html">→ Tableau de bord interactif</a></div>
+</header>
+
+<h2>1. Messages clés — période {{ b.periode }}</h2>
+{% if b.messages %}<ul>{% for m in b.messages %}<li>{{ m | safe }}</li>{% endfor %}</ul>{% else %}<p>Aucun signal sur la période.</p>{% endif %}
+
+<h2>2. Situation des 4 dernières semaines</h2>
+<table>
+  <thead><tr><th>Maladie</th><th class="num">Cas<br>{{ b.periode }}</th><th class="num">Même période<br>{{ b.annee - 1 }}</th><th class="num">Variation</th><th class="num">Niveau attendu<br>(canal endémique)</th><th class="num">Semaines<br>exploitables</th><th>Signal</th></tr></thead>
+  <tbody>{% for r in b.tableau %}<tr>
+    <td>{{ r.libelle }}</td><td class="num">{{ r.cas | n }}</td><td class="num">{{ r.cas_prec | n }}</td>
+    <td class="num {% if r.variation == r.variation and r.variation > 0.2 %}haut{% elif r.variation == r.variation and r.variation < -0.2 %}bas{% endif %}">{% if r.variation == r.variation %}{{ '%+.0f' % (100 * r.variation) }} %{% else %}–{% endif %}</td>
+    <td class="num">{{ r.attendu | n }}</td><td class="num">{{ r.semaines_ok }}/4</td>
+    <td>{% if r.alertes_c2 %}<span class="sig">▲ C2 ×{{ r.alertes_c2 }}</span> {% endif %}{% if r.alertes_canal %}<span class="sig">▲ canal ×{{ r.alertes_canal }}</span>{% endif %}</td></tr>{% endfor %}</tbody>
+</table>
+<p class="meta">Cas = cas notifiés (suspects et confirmés), rattrapages de notification répartis. Niveau attendu = moyenne des semaines comparables des années de référence (hors 2020-2021). Un signal appelle une vérification, pas une conclusion.</p>
+
+<h2>3. Bilan 2019 – 2023</h2>
+<table>
+  <thead><tr><th>Maladie</th>{% for a in range(2019, 2024) %}<th class="num">Cas {{ a }}</th>{% endfor %}<th class="num">Incidence 2023<br>/100 000</th><th class="num">2023 / 2019</th></tr></thead>
+  <tbody>{% for r in synth %}<tr><td>{{ r.libelle }}</td>
+    {% for a in range(2019, 2024) %}<td class="num">{{ r['cas_' ~ a] | n }}</td>{% endfor %}
+    <td class="num">{{ r.inc_2023 | d2 }}</td>
+    <td class="num {% if r.rapport_2023_2019 == r.rapport_2023_2019 and r.rapport_2023_2019 > 1.2 %}haut{% elif r.rapport_2023_2019 == r.rapport_2023_2019 and r.rapport_2023_2019 < 0.8 %}bas{% endif %}">{% if r.rapport_2023_2019 == r.rapport_2023_2019 %}×{{ r.rapport_2023_2019 | d2 }}{% else %}–{% endif %}</td></tr>{% endfor %}</tbody>
+</table>
+<p class="meta">2020 : 28 semaines publiées sur 52 ; 2023 : semaines 1 à 43. Les comparaisons utilisent l'incidence <i>annualisée</i> (moyenne hebdomadaire × 52 / population Banque mondiale).</p>
+<img src="{{ figs.evolution }}" alt="Rapport d'incidence 2023 / 2019 par maladie">
+<img src="{{ figs.series }}" alt="Cas hebdomadaires 2019-2023 des principales maladies">
+
+<h2>4. Détection des signaux</h2>
+<h3>4.1 Validation sur deux événements réels de 2019</h3>
+<table>
+  <thead><tr><th>Événement</th><th class="num">Semaine de l'annonce</th><th class="num">1re alerte C2</th><th class="num">Avance (semaines)</th></tr></thead>
+  <tbody>{% for r in validation %}<tr><td>{{ r.evenement }}</td><td class="num">S{{ r.semaine_annonce }}</td><td class="num">{% if r.premiere_alerte_c2 %}S{{ r.premiere_alerte_c2 }}{% else %}aucune{% endif %}</td><td class="num">{% if r.avance_semaines is not none %}{{ '%+d' % r.avance_semaines }}{% else %}–{% endif %}</td></tr>{% endfor %}</tbody>
+</table>
+<img src="{{ figs.validation }}" alt="Alertes C2 face aux annonces officielles de 2019">
+<p>La dengue de 2019 est détectée <b>avant</b> l'alerte nationale. La rougeole ne l'est qu'avec retard : la flambée avait commencé avant le début des données et la méthode C2 a besoin de quelques semaines d'historique pour construire sa référence. C'est une limite structurelle des méthodes à fenêtre glissante, à garder en tête lors de la mise en place d'un système.</p>
+
+<h3>4.2 Deux méthodes, deux logiques</h3>
+<img src="{{ figs.methodes }}" alt="Comparaison EARS C2 et canal endémique sur la coqueluche 2023">
+<p>EARS C2 réagit aux <b>ruptures brutales</b> par rapport aux semaines récentes ; le canal endémique repère les <b>niveaux durablement supérieurs</b> à la normale saisonnière, comme la hausse progressive de la coqueluche en 2023. Les deux sont complémentaires.</p>
+<table>
+  <thead><tr><th>Maladie</th><th class="num">Semaines évaluées</th><th class="num">Alertes C2</th><th class="num">Alertes canal</th><th class="num">Communes</th></tr></thead>
+  <tbody>{% for r in comparaison %}<tr><td>{{ r.libelle }}</td><td class="num">{{ r.semaines_evaluees }}</td><td class="num">{{ r.alertes_c2 }}</td><td class="num">{{ r.alertes_canal }}</td><td class="num">{{ r.alertes_communes }}</td></tr>{% endfor %}</tbody>
+</table>
+
+<h2>5. Qualité des données</h2>
+<img src="{{ figs.qualite }}" alt="Statut qualité de chaque valeur hebdomadaire">
+<table>
+  <thead><tr><th>Règle de contrôle</th><th>Traitement</th><th class="num">Valeurs</th></tr></thead>
+  <tbody>{% for r in journal %}<tr><td>{{ r.regle }}</td><td>{{ r.action }}</td><td class="num">{{ r.n | n }}</td></tr>{% endfor %}</tbody>
+</table>
+<p class="meta">Sur {{ n_valeurs | n }} valeurs attendues (20 maladies × semaines de la période). Détail ligne par ligne : <code>sorties/journal_qualite.csv</code>.</p>
+
+<h2>6. Méthodes et limites</h2>
+<ul>
+  <li><b>Données</b> : cas hebdomadaires nationaux de 20 maladies, publiés par le DOH (PIDSR / EDCS) et compilés par S. J. Parreño ; population : Banque mondiale (SP.POP.TOTL).</li>
+  <li><b>Contrôle qualité</b> : aucune valeur n'est inventée. Les valeurs impossibles ou recopiées sont écartées ; les pics de rattrapage sont conservés mais répartis sur les semaines restées à zéro (le total est inchangé) ; les valeurs atypiques sont seulement signalées.</li>
+  <li><b>EARS C2</b> : référence = {{ p.alertes.ears_c2.semaines_reference }} semaines, décalage de {{ p.alertes.ears_c2.decalage }} semaines, alerte si l'écart dépasse {{ p.alertes.ears_c2.seuil }} écarts-types et si au moins {{ p.alertes.ears_c2.cas_min }} cas sont notifiés.</li>
+  <li><b>Canal endémique</b> : moyenne + {{ p.alertes.canal_endemique.k_alerte }} écarts-types des semaines ± {{ p.alertes.canal_endemique.fenetre_semaines }} des années antérieures, en excluant 2020 et 2021 (notification perturbée par la COVID-19) ; en 2022 la référence ne repose que sur 2019.</li>
+  <li><b>Limites</b> : données nationales uniquement (pas d'analyse géographique) ; pas de décès (pas de létalité) ; cas notifiés et non incidence réelle ; 2020 très incomplète ; la date de début de semaine est approchée pour les graphiques ; les variations peuvent refléter l'activité de surveillance autant que la transmission.</li>
+</ul>
+
+<footer>Généré automatiquement le {{ genere_le }} par <code>python -m surveillance</code> (v{{ version }}). Code, données et méthodes : dépôt GitHub <code>analyse-surveillance-epidemiologique</code>.</footer>
+</main>
+</body>
+</html>
