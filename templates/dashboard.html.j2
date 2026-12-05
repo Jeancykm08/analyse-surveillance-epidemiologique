@@ -110,7 +110,7 @@
       <div id="g-serie" class="graph"></div>
     </section>
     <div class="bas">
-      <section class="carte"><h3>Qualité des données</h3><div class="sous">Statut de chaque semaine (lignes = années)</div><div id="g-qualite" class="graph"></div></section>
+      <section class="carte"><h3>Qualité des données</h3><div class="sous">Colonnes = semaines 1 à 52 · lignes = années</div><div id="g-qualite" class="graph"></div></section>
       <section class="carte"><h3>Incidence annualisée</h3><div class="sous">Cas pour 100 000 habitants</div><div id="g-annuel" class="graph"></div></section>
       <section class="carte"><h3>Épisodes de signaux</h3><div class="sous">Semaines en alerte consécutives</div>
         <div class="defil"><table><thead><tr><th>Méthode</th><th>Début</th><th>Fin</th><th class="num">Sem.</th><th class="num">Pic</th></tr></thead><tbody id="t-ep"></tbody></table></div>
@@ -174,7 +174,7 @@ function maj() {
   S.annee.forEach((a, i) => { const r = ans.indexOf(a); if (S.semaine[i] <= 52) { z[r][S.semaine[i] - 1] = ordre.indexOf(S.statut[i]); txt[r][S.semaine[i] - 1] = libStatut[S.statut[i]]; } });
   Plotly.react("g-qualite", [{ type: "heatmap", z, x: Array.from({ length: 52 }, (_, i) => i + 1), y: ans.map(String), text: txt, colorscale: echelle,
     zmin: -0.5, zmax: n - 0.5, showscale: false, xgap: 1, ygap: 2, hovertemplate: "%{y}-S%{x}<br>%{text}<extra></extra>" }],
-    { ...base, margin: { l: 38, r: 4, t: 2, b: 28 }, xaxis: { dtick: 4, title: { text: "semaine", standoff: 4 } }, yaxis: { autorange: "reversed", type: "category" } }, cfg);
+    { ...base, margin: { l: 38, r: 4, t: 2, b: 28 }, xaxis: { dtick: 4 }, yaxis: { autorange: "reversed", type: "category" } }, cfg);
 
   // Incidence annuelle
   Plotly.react("g-annuel", [{ type: "bar", x: ans.map(String), y: ans.map(a => syn[a].inc), marker: { color: ans.map(a => (per === "all" || +per === a) ? C.bleu : C.bleuClair) },
