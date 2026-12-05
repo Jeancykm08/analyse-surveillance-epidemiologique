@@ -6,66 +6,129 @@
 <title>Tableau de bord — surveillance des maladies à déclaration obligatoire (Philippines, 2019-2023)</title>
 <script src="https://cdn.jsdelivr.net/npm/plotly.js-dist-min@2.35.2/plotly.min.js"></script>
 <style>
-  .viz-root { color-scheme: light; --surface:#fff; --fond:#f4f6f9; --texte:#191919; --texte2:#666; --ligne:#e6e8eb; }
+  .viz-root { color-scheme: light; --surface:#fff; --fond:#f1f3f6; --texte:#191919; --texte2:#5f6670; --ligne:#e3e6ea;
+    --marine:#0e3d7e; --bleu:#257de0; --orange:#f47230; }
   * { box-sizing: border-box; }
-  body { margin: 0; font-family: "Segoe UI", system-ui, -apple-system, Roboto, sans-serif; background: var(--fond); color: var(--texte); }
-  header { background: #0e3d7e; color: #fff; padding: 16px 24px; }
-  header h1 { margin: 0; font-size: 20px; } header p { margin: 5px 0 0; font-size: 13px; opacity: .92; } header a { color: #cce3fd; }
-  .conteneur { max-width: 1280px; margin: 0 auto; padding: 16px 24px 40px; }
-  .filtres { display: flex; gap: 16px; flex-wrap: wrap; align-items: end; margin-bottom: 14px; }
-  label { font-size: 12px; color: var(--texte2); display: flex; flex-direction: column; gap: 4px; }
-  select { font: inherit; padding: 6px 10px; border: 1px solid #c9ced6; border-radius: 6px; background: #fff; min-width: 260px; }
-  .kpis { display: grid; grid-template-columns: repeat(5, 1fr); gap: 12px; margin-bottom: 14px; }
-  .kpi { background: var(--surface); border: 1px solid var(--ligne); border-radius: 8px; padding: 12px 14px; }
-  .kpi .v { font-size: 24px; font-weight: 700; } .kpi .l { font-size: 12px; color: var(--texte2); }
-  .grille { display: grid; grid-template-columns: 2fr 1fr; gap: 14px; }
-  .carte { background: var(--surface); border: 1px solid var(--ligne); border-radius: 8px; padding: 12px 14px; min-width: 0; }
-  .carte h2 { font-size: 14px; margin: 0 0 2px; } .sous { font-size: 12px; color: var(--texte2); margin-bottom: 6px; }
-  .large { grid-column: 1 / -1; }
-  table { border-collapse: collapse; width: 100%; font-size: 12.5px; }
-  th { text-align: left; color: var(--texte2); border-bottom: 1px solid #ccc; padding: 5px 6px; position: sticky; top: 0; background: #fff; }
-  td { border-bottom: 1px solid var(--ligne); padding: 5px 6px; } .num { text-align: right; font-variant-numeric: tabular-nums; }
-  .defil { max-height: 300px; overflow: auto; }
-  .badge { display: inline-block; padding: 1px 8px; border-radius: 10px; font-size: 11px; font-weight: 600; }
+  html, body { height: 100%; }
+  body { margin: 0; font-family: "Segoe UI", system-ui, -apple-system, Roboto, sans-serif; font-size: 13px; background: var(--fond); color: var(--texte); }
+  .app { display: grid; grid-template-columns: 250px 1fr; grid-template-rows: 44px 1fr; height: 100vh; }
+  /* En-tête */
+  .entete { grid-column: 1 / -1; display: flex; align-items: center; gap: 14px; padding: 0 16px; background: var(--marine); color: #fff; }
+  .entete h1 { font-size: 15px; margin: 0; font-weight: 600; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .entete .tag { font-size: 11px; opacity: .8; white-space: nowrap; }
+  .entete a { margin-left: auto; color: #fff; font-size: 12px; text-decoration: none; border: 1px solid rgba(255,255,255,.45); border-radius: 5px; padding: 4px 10px; white-space: nowrap; }
+  .entete a:hover { background: rgba(255,255,255,.12); }
+  /* Barre latérale */
+  .laterale { background: var(--surface); border-right: 1px solid var(--ligne); padding: 14px; overflow-y: auto; display: flex; flex-direction: column; gap: 16px; }
+  .laterale h2 { font-size: 11px; text-transform: uppercase; letter-spacing: .06em; color: var(--texte2); margin: 0 0 6px; font-weight: 600; }
+  label { display: block; font-size: 12px; color: var(--texte2); margin-bottom: 4px; }
+  select { width: 100%; font: inherit; padding: 6px 8px; border: 1px solid #c9ced6; border-radius: 6px; background: #fff; margin-bottom: 10px; }
+  .legende { list-style: none; margin: 0; padding: 0; display: grid; gap: 4px; font-size: 12px; }
+  .legende li { display: flex; align-items: center; gap: 7px; }
+  .pastille { width: 12px; height: 12px; border-radius: 2px; flex: none; border: 1px solid rgba(0,0,0,.08); }
+  .trait { width: 16px; height: 0; border-top: 2px solid; flex: none; }
+  .tri { width: 0; height: 0; border-left: 5px solid transparent; border-right: 5px solid transparent; border-bottom: 9px solid; flex: none; margin: 0 3px; }
+  .note { font-size: 11px; color: var(--texte2); line-height: 1.45; margin: 0; }
+  /* Zone principale */
+  .principal { padding: 12px 14px; overflow-y: auto; display: grid; gap: 10px; grid-template-rows: auto minmax(300px, 1.25fr) minmax(250px, 1fr); }
+  .kpis { display: grid; grid-template-columns: repeat(5, 1fr); gap: 10px; }
+  .kpi { background: var(--surface); border: 1px solid var(--ligne); border-radius: 7px; padding: 8px 12px; }
+  .kpi .v { font-size: 20px; font-weight: 700; line-height: 1.2; } .kpi .l { font-size: 11px; color: var(--texte2); }
+  .carte { background: var(--surface); border: 1px solid var(--ligne); border-radius: 7px; padding: 10px 12px; display: flex; flex-direction: column; min-width: 0; min-height: 0; }
+  .carte h3 { font-size: 13px; margin: 0; } .carte .sous { font-size: 11px; color: var(--texte2); margin: 2px 0 4px; }
+  .graph { flex: 1; min-height: 0; }
+  .bas { display: grid; grid-template-columns: 1.3fr 0.8fr 1.1fr; gap: 10px; min-height: 0; }
+  table { border-collapse: collapse; width: 100%; font-size: 12px; }
+  th { text-align: left; color: var(--texte2); font-weight: 600; border-bottom: 1px solid #ccc; padding: 4px 5px; position: sticky; top: 0; background: #fff; }
+  td { border-bottom: 1px solid var(--ligne); padding: 4px 5px; } .num { text-align: right; font-variant-numeric: tabular-nums; }
+  .defil { flex: 1; overflow: auto; min-height: 0; }
+  .badge { display: inline-block; padding: 0 7px; border-radius: 9px; font-size: 11px; font-weight: 600; }
   .C2 { background: #e3effc; color: #1757ac; } .Canal { background: #fdeede; color: #9a4a17; }
-  footer { font-size: 12px; color: var(--texte2); margin-top: 18px; line-height: 1.5; }
-  @media (max-width: 900px) { .grille { grid-template-columns: 1fr; } .kpis { grid-template-columns: repeat(2, 1fr); } }
+  @media (max-width: 1000px) {
+    .app { display: flex; flex-direction: column; height: auto; }
+    .entete { min-height: 44px; flex-wrap: wrap; padding: 8px 14px; } .entete .tag { display: none; }
+    /* sur téléphone : filtres, puis graphiques, puis légendes et sources */
+    .laterale { display: contents; }
+    .laterale > section { background: var(--surface); padding: 10px 14px; order: 3; border-top: 1px solid var(--ligne); }
+    .laterale > section.filtres { order: 1; border-top: none; }
+    .principal { order: 2; display: flex; flex-direction: column; overflow: visible; }
+    .graph { flex: none; }
+    .kpis { grid-template-columns: repeat(2, 1fr); }
+    .bas { grid-template-columns: 1fr; }
+    #g-serie { height: 320px; } #g-qualite, #g-annuel { height: 240px; } .defil { max-height: 260px; }
+  }
 </style>
 </head>
 <body class="viz-root">
-<header>
-  <h1>Surveillance des maladies à déclaration obligatoire — Philippines, 2019-2023</h1>
-  <p>20 maladies · données nationales hebdomadaires (PIDSR / EDCS) · contrôle qualité, indicateurs et détection des signaux · <a href="bulletin.html">Bulletin et rapport d'analyse</a></p>
-</header>
-<div class="conteneur">
-  <div class="filtres">
-    <label>Maladie<select id="f-maladie"></select></label>
-    <label>Période<select id="f-periode"><option value="all">2019 – 2023</option><option>2019</option><option>2020</option><option>2021</option><option>2022</option><option>2023</option></select></label>
-  </div>
-  <div class="kpis">
-    <div class="kpi"><div class="v" id="k-cas">–</div><div class="l" id="k-cas-l">cas notifiés</div></div>
-    <div class="kpi"><div class="v" id="k-inc">–</div><div class="l" id="k-inc-l">incidence annualisée /100 000</div></div>
-    <div class="kpi"><div class="v" id="k-ev">–</div><div class="l">incidence 2023 / 2019</div></div>
-    <div class="kpi"><div class="v" id="k-compl">–</div><div class="l" id="k-compl-l">semaines exploitables</div></div>
-    <div class="kpi"><div class="v" id="k-sig">–</div><div class="l">semaines en alerte C2 / canal</div></div>
-  </div>
-  <div class="grille">
-    <div class="carte large"><h2 id="t-serie">Cas hebdomadaires et seuils d'alerte</h2><div class="sous">Cas ajustés (rattrapages répartis) · seuils EARS C2 et canal endémique · triangles = semaines en alerte · survol = valeur brute et statut qualité</div><div id="g-serie" style="height:380px"></div></div>
-    <div class="carte"><h2>Qualité des données</h2><div class="sous">Statut de chaque valeur hebdomadaire (lignes = années)</div><div id="g-qualite" style="height:300px"></div></div>
-    <div class="carte"><h2>Incidence annualisée</h2><div class="sous">Cas pour 100 000 habitants (population Banque mondiale)</div><div id="g-annuel" style="height:300px"></div></div>
-    <div class="carte large"><h2>Épisodes de signaux</h2><div class="sous">Semaines en alerte consécutives regroupées · à vérifier puis investiguer, un signal n'est pas une épidémie confirmée</div>
-      <div class="defil"><table><thead><tr><th>Méthode</th><th>Début</th><th>Fin</th><th class="num">Semaines en alerte</th><th class="num">Pic hebdomadaire (cas)</th></tr></thead><tbody id="t-ep"></tbody></table></div></div>
-  </div>
-  <footer>Source : S. J. Parreño, <i>Philippine Epidemiological Data</i>, Mendeley Data, DOI 10.17632/v98325dpxv.1 (CC BY 4.0), d'après les rapports PIDSR/EDCS du ministère de la Santé des Philippines ; population : Banque mondiale. Analyse indépendante, à visée de démonstration méthodologique — pas une publication officielle. Généré le {{ genere_le }} (v{{ version }}).</footer>
+<div class="app">
+  <header class="entete">
+    <h1>Surveillance des maladies à déclaration obligatoire — Philippines, 2019-2023</h1>
+    <span class="tag">20 maladies · données nationales hebdomadaires (PIDSR / EDCS)</span>
+    <a href="bulletin.html">Bulletin et rapport d'analyse →</a>
+  </header>
+
+  <aside class="laterale">
+    <section class="filtres">
+      <h2>Filtres</h2>
+      <label for="f-maladie">Maladie</label><select id="f-maladie"></select>
+      <label for="f-periode">Période</label>
+      <select id="f-periode"><option value="all">2019 – 2023</option><option>2019</option><option>2020</option><option>2021</option><option>2022</option><option>2023</option></select>
+    </section>
+    <section>
+      <h2>Détection des signaux</h2>
+      <ul class="legende">
+        <li><span class="pastille" style="background:#9dc8f7"></span>Cas notifiés (ajustés)</li>
+        <li><span class="trait" style="border-color:#257de0"></span>Seuil EARS C2</li>
+        <li><span class="trait" style="border-color:#f47230"></span>Seuil canal endémique</li>
+        <li><span class="tri" style="border-bottom-color:#257de0"></span>Semaine en alerte (C2)</li>
+        <li><span class="tri" style="border-bottom-color:#f47230"></span>Semaine en alerte (canal)</li>
+      </ul>
+    </section>
+    <section>
+      <h2>Statut qualité</h2>
+      <ul class="legende" id="leg-statuts"></ul>
+    </section>
+    <section>
+      <p class="note"><b>EARS C2</b> compare chaque semaine aux 7 semaines récentes ; le <b>canal endémique</b> la compare aux mêmes semaines des années antérieures (hors 2020-2021). Un signal appelle une vérification, pas une conclusion.</p>
+    </section>
+    <section>
+      <p class="note">Source : S. J. Parreño, <i>Philippine Epidemiological Data</i>, Mendeley Data, DOI 10.17632/v98325dpxv.1 (CC BY 4.0), d'après les rapports PIDSR/EDCS du ministère de la Santé ; population : Banque mondiale. Analyse indépendante, pas une publication officielle. Généré le {{ genere_le }} (v{{ version }}).</p>
+    </section>
+  </aside>
+
+  <main class="principal">
+    <div class="kpis">
+      <div class="kpi"><div class="v" id="k-cas">–</div><div class="l" id="k-cas-l">cas notifiés</div></div>
+      <div class="kpi"><div class="v" id="k-inc">–</div><div class="l" id="k-inc-l">incidence annualisée /100 000</div></div>
+      <div class="kpi"><div class="v" id="k-ev">–</div><div class="l">incidence 2023 / 2019</div></div>
+      <div class="kpi"><div class="v" id="k-compl">–</div><div class="l">semaines exploitables</div></div>
+      <div class="kpi"><div class="v" id="k-sig">–</div><div class="l">semaines en alerte C2 / canal</div></div>
+    </div>
+    <section class="carte">
+      <h3 id="t-serie">Cas hebdomadaires et seuils d'alerte</h3>
+      <div class="sous">Survol : valeur brute du fichier et statut qualité de la semaine</div>
+      <div id="g-serie" class="graph"></div>
+    </section>
+    <div class="bas">
+      <section class="carte"><h3>Qualité des données</h3><div class="sous">Statut de chaque semaine (lignes = années)</div><div id="g-qualite" class="graph"></div></section>
+      <section class="carte"><h3>Incidence annualisée</h3><div class="sous">Cas pour 100 000 habitants</div><div id="g-annuel" class="graph"></div></section>
+      <section class="carte"><h3>Épisodes de signaux</h3><div class="sous">Semaines en alerte consécutives</div>
+        <div class="defil"><table><thead><tr><th>Méthode</th><th>Début</th><th>Fin</th><th class="num">Sem.</th><th class="num">Pic</th></tr></thead><tbody id="t-ep"></tbody></table></div>
+      </section>
+    </div>
+  </main>
 </div>
 <script>
 const D = {{ data_json | safe }};
-const C = { bleu: "#257de0", bleuClair: "#9dc8f7", orange: "#f47230", critique: "#dc3c3d", texte2: "#666666", grille: "#eeeeee" };
+const C = { bleu: "#257de0", bleuClair: "#9dc8f7", orange: "#f47230", grille: "#eeeeee" };
 const fr = (n, d = 0) => n == null || isNaN(n) ? "–" : Number(n).toLocaleString("fr-FR", { maximumFractionDigits: d, minimumFractionDigits: d });
-const base = { margin: { l: 56, r: 12, t: 8, b: 40 }, font: { family: "Segoe UI, system-ui, sans-serif", size: 11, color: C.texte2 },
-  paper_bgcolor: "rgba(0,0,0,0)", plot_bgcolor: "rgba(0,0,0,0)", hoverlabel: { bgcolor: "#fff", bordercolor: "#ccc", font: { color: "#191919" } } };
-const cfg = { displaylogo: false, responsive: true, locale: "fr", modeBarButtonsToRemove: ["lasso2d", "select2d"] };
+const base = { margin: { l: 46, r: 8, t: 4, b: 30 }, font: { family: "Segoe UI, system-ui, sans-serif", size: 11, color: "#5f6670" }, autosize: true,
+  paper_bgcolor: "rgba(0,0,0,0)", plot_bgcolor: "rgba(0,0,0,0)", showlegend: false, hoverlabel: { bgcolor: "#fff", bordercolor: "#ccc", font: { color: "#191919" } } };
+const cfg = { displaylogo: false, responsive: true, locale: "fr", modeBarButtonsToRemove: ["lasso2d", "select2d", "autoScale2d"] };
 const libStatut = Object.fromEntries(D.statuts.map(s => [s.code, s.libelle]));
+
+document.getElementById("leg-statuts").innerHTML = D.statuts.filter(s => s.code !== "hors_periode")
+  .map(s => `<li><span class="pastille" style="background:${s.couleur}"></span>${s.libelle}</li>`).join("");
 
 const fm = document.getElementById("f-maladie"), fp = document.getElementById("f-periode");
 const groupes = {};
@@ -79,54 +142,53 @@ function maj() {
   const pick = k => idx.map(i => S[k][i]);
   const annees = per === "all" ? [2019, 2020, 2021, 2022, 2023] : [+per];
   const syn = D.synthese[code];
-  const cas = annees.reduce((s, a) => s + (syn[a].cas || 0), 0);
-  document.getElementById("k-cas").textContent = fr(cas);
+
+  document.getElementById("k-cas").textContent = fr(annees.reduce((s, a) => s + (syn[a].cas || 0), 0));
   document.getElementById("k-cas-l").textContent = "cas notifiés " + (per === "all" ? "2019-2023" : per);
-  const inc = per === "all" ? syn[2023].inc : syn[+per].inc;
-  document.getElementById("k-inc").textContent = fr(inc, 2);
+  document.getElementById("k-inc").textContent = fr(per === "all" ? syn[2023].inc : syn[+per].inc, 2);
   document.getElementById("k-inc-l").textContent = "incidence annualisée /100 000 (" + (per === "all" ? "2023" : per) + ")";
   const ev = syn[2019].inc ? syn[2023].inc / syn[2019].inc : null;
   document.getElementById("k-ev").textContent = ev == null ? "–" : "×" + fr(ev, 2);
-  const compl = annees.reduce((s, a) => s + syn[a].compl, 0) / annees.length;
-  document.getElementById("k-compl").textContent = fr(100 * compl) + " %";
+  document.getElementById("k-compl").textContent = fr(100 * annees.reduce((s, a) => s + syn[a].compl, 0) / annees.length) + " %";
   document.getElementById("k-sig").textContent = pick("alerte_c2").filter(Boolean).length + " / " + pick("alerte_canal").filter(Boolean).length;
 
-  // Série hebdomadaire et seuils
-  const x = pick("date"), y = pick("cas");
+  // Série hebdomadaire
+  const x = pick("date");
   const custom = idx.map(i => [S.annee[i] + "-S" + String(S.semaine[i]).padStart(2, "0"), S.cas_bruts[i] == null ? "–" : fr(S.cas_bruts[i]), libStatut[S.statut[i]]]);
   const al = (k, coul, nom) => { const j = idx.filter(i => S[k][i]); return { type: "scatter", mode: "markers", name: nom, x: j.map(i => S.date[i]), y: j.map(i => S.cas[i]),
-      marker: { symbol: "triangle-up", size: 10, color: coul, line: { color: "#fff", width: 1.5 } }, hovertemplate: nom + " · %{y:,.0f} cas<extra></extra>" }; };
+      marker: { symbol: "triangle-up", size: 9, color: coul, line: { color: "#fff", width: 1.2 } }, hovertemplate: nom + " · %{y:,.0f} cas<extra></extra>" }; };
   document.getElementById("t-serie").textContent = "Cas hebdomadaires et seuils d'alerte — " + lib;
   Plotly.react("g-serie", [
-    { type: "bar", name: "Cas notifiés", x, y, customdata: custom, marker: { color: C.bleuClair },
+    { type: "bar", name: "Cas", x, y: pick("cas"), customdata: custom, marker: { color: C.bleuClair },
       hovertemplate: "<b>%{customdata[0]}</b><br>Cas retenus : %{y:,.0f}<br>Valeur brute : %{customdata[1]}<br>Qualité : %{customdata[2]}<extra></extra>" },
-    { type: "scatter", mode: "lines", name: "Seuil EARS C2", x, y: pick("seuil_c2"), line: { color: C.bleu, width: 1.8 }, connectgaps: false, hovertemplate: "Seuil C2 : %{y:,.0f}<extra></extra>" },
-    { type: "scatter", mode: "lines", name: "Seuil canal endémique", x, y: pick("canal_seuil"), line: { color: C.orange, width: 1.8 }, connectgaps: false, hovertemplate: "Seuil canal : %{y:,.0f}<extra></extra>" },
+    { type: "scatter", mode: "lines", name: "Seuil C2", x, y: pick("seuil_c2"), line: { color: C.bleu, width: 1.6 }, hovertemplate: "Seuil C2 : %{y:,.0f}<extra></extra>" },
+    { type: "scatter", mode: "lines", name: "Seuil canal", x, y: pick("canal_seuil"), line: { color: C.orange, width: 1.6 }, hovertemplate: "Seuil canal : %{y:,.0f}<extra></extra>" },
     al("alerte_c2", C.bleu, "Alerte C2"), al("alerte_canal", C.orange, "Alerte canal")],
-    { ...base, bargap: 0.1, hovermode: "closest", legend: { orientation: "h", y: 1.12, x: 0 }, xaxis: { showgrid: false, type: "date" },
-      yaxis: { gridcolor: C.grille, title: "cas", rangemode: "tozero" } }, cfg);
+    { ...base, bargap: 0.1, hovermode: "closest", xaxis: { showgrid: false, type: "date" }, yaxis: { gridcolor: C.grille, rangemode: "tozero" } }, cfg);
 
-  // Qualité : années × semaines
-  const ordre = D.statuts.map(s => s.code), n = ordre.length;
-  const echelle = []; D.statuts.forEach((s, i) => { echelle.push([i / n, s.couleur]); echelle.push([(i + 1) / n, s.couleur]); });
-  const ans = [2019, 2020, 2021, 2022, 2023], z = ans.map(() => Array(52).fill(ordre.indexOf("hors_periode"))), txt = ans.map(() => Array(52).fill(libStatut["hors_periode"]));
+  // Qualité
+  const ordre = D.statuts.map(s => s.code), n = ordre.length, echelle = [];
+  D.statuts.forEach((s, i) => { echelle.push([i / n, s.couleur]); echelle.push([(i + 1) / n, s.couleur]); });
+  const ans = [2019, 2020, 2021, 2022, 2023], hp = ordre.indexOf("hors_periode");
+  const z = ans.map(() => Array(52).fill(hp)), txt = ans.map(() => Array(52).fill(libStatut.hors_periode));
   S.annee.forEach((a, i) => { const r = ans.indexOf(a); if (S.semaine[i] <= 52) { z[r][S.semaine[i] - 1] = ordre.indexOf(S.statut[i]); txt[r][S.semaine[i] - 1] = libStatut[S.statut[i]]; } });
-  Plotly.react("g-qualite", [{ type: "heatmap", z, x: Array.from({ length: 52 }, (_, i) => i + 1), y: ans.map(String), text: txt, colorscale: echelle, zmin: -0.5, zmax: n - 0.5,
-    showscale: false, xgap: 1, ygap: 2, hovertemplate: "%{y}-S%{x}<br>%{text}<extra></extra>" }],
-    { ...base, margin: { l: 44, r: 8, t: 4, b: 36 }, xaxis: { title: "semaine", dtick: 4 }, yaxis: { autorange: "reversed", type: "category" } }, cfg);
+  Plotly.react("g-qualite", [{ type: "heatmap", z, x: Array.from({ length: 52 }, (_, i) => i + 1), y: ans.map(String), text: txt, colorscale: echelle,
+    zmin: -0.5, zmax: n - 0.5, showscale: false, xgap: 1, ygap: 2, hovertemplate: "%{y}-S%{x}<br>%{text}<extra></extra>" }],
+    { ...base, margin: { l: 38, r: 4, t: 2, b: 28 }, xaxis: { dtick: 4, title: { text: "semaine", standoff: 4 } }, yaxis: { autorange: "reversed", type: "category" } }, cfg);
 
   // Incidence annuelle
   Plotly.react("g-annuel", [{ type: "bar", x: ans.map(String), y: ans.map(a => syn[a].inc), marker: { color: ans.map(a => (per === "all" || +per === a) ? C.bleu : C.bleuClair) },
     customdata: ans.map(a => [fr(syn[a].cas), fr(100 * syn[a].compl)]), hovertemplate: "%{x}<br>%{y:.2f} /100 000<br>%{customdata[0]} cas · %{customdata[1]} % des semaines<extra></extra>" }],
-    { ...base, margin: { l: 48, r: 8, t: 8, b: 30 }, yaxis: { gridcolor: C.grille, rangemode: "tozero" }, xaxis: { type: "category" } }, cfg);
+    { ...base, margin: { l: 40, r: 4, t: 4, b: 24 }, yaxis: { gridcolor: C.grille, rangemode: "tozero" }, xaxis: { type: "category" } }, cfg);
 
   // Épisodes
   const eps = D.episodes[code].filter(e => per === "all" || e.debut.startsWith(per));
-  document.getElementById("t-ep").innerHTML = eps.length ? eps.map(e => `<tr><td><span class="badge ${e.methode}">${e.methode === "C2" ? "EARS C2" : "Canal endémique"}</span></td><td>${e.debut}</td><td>${e.fin}</td><td class="num">${e.semaines}</td><td class="num">${fr(e.pic)}</td></tr>`).join("")
+  document.getElementById("t-ep").innerHTML = eps.length ? eps.map(e => `<tr><td><span class="badge ${e.methode}">${e.methode === "C2" ? "C2" : "Canal"}</span></td><td>${e.debut}</td><td>${e.fin}</td><td class="num">${e.semaines}</td><td class="num">${fr(e.pic)}</td></tr>`).join("")
     : `<tr><td colspan="5">Aucun signal sur la période sélectionnée.</td></tr>`;
 }
 fm.addEventListener("change", maj); fp.addEventListener("change", maj);
 maj();
+window.addEventListener("resize", () => ["g-serie", "g-qualite", "g-annuel"].forEach(id => Plotly.Plots.resize(id)));
 </script>
 </body>
 </html>
